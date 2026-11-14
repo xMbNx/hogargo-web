@@ -1,7 +1,7 @@
 ---
 const title = "Manual de HogarGo | Guía visual con infografías";
 const description =
-  "Manual de usuario de HogarGo con infografías: tareas y puntos, planificador, gastos compartidos, finanzas personales, lista de la compra y HogarPlus. Descárgalo en PDF.";
+  "Manual de usuario de HogarGo con infografías: tareas y puntos, planificador, gastos compartidos, finanzas personales, utilidades, lista de la compra, calendario, modo familia y HogarPlus. Descárgalo en PDF.";
 const pdf = "/manual/HogarGo-Manual.pdf";
 const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : path);
 ---
@@ -44,8 +44,8 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   <img class="logo" src="/manual/img/logo.webp" alt="Logo de HogarGo">
   <div class="tipo">Manual de usuario</div>
   <h1>HogarGo</h1>
-  <p class="lema" style="color:#fff">Tu casa, organizada entre todos: tareas, compra y gastos en una sola app.</p>
-  <span class="version">Versión 1.3.6 · Android</span>
+  <p class="lema" style="color:#fff">Tu casa, organizada entre todos: tareas, compra, gastos y calendario en una sola app.</p>
+  <span class="version">Edición de noviembre de 2026 · Android</span>
 
   <div class="pilares">
     <div class="pilar"><div class="e">✅</div><strong>Tareas</strong><span>Reparte, planifica y suma puntos</span></div>
@@ -53,7 +53,9 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     <div class="pilar"><div class="e">💼</div><strong>Finanzas</strong><span>Tu cuenta, presupuestos y ahorro</span></div>
     <div class="pilar"><div class="e">🛒</div><strong>Compra</strong><span>Listas compartidas, también por voz</span></div>
     <div class="pilar"><div class="e">🏆</div><strong>Logros</strong><span>Rachas, niveles y retos del hogar</span></div>
-    <div class="pilar"><div class="e">🎁</div><strong>Recompensas</strong><span>Canjea tus puntos por premios</span></div>
+    <div class="pilar"><div class="e">⚡</div><strong>Utilidades</strong><span>Luz, gasolineras y compañías</span></div>
+    <div class="pilar"><div class="e">📆</div><strong>Calendario</strong><span>Citas, recibos y cumpleaños</span></div>
+    <div class="pilar"><div class="e">🧸</div><strong>Familia</strong><span>Tareas y modo infantil para peques</span></div>
   </div>
 
   <img class="movil-portada" src="/manual/img/01_inicio.jpg" alt="Pantalla de inicio de HogarGo">
@@ -73,19 +75,22 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     <a href="#recompensas" style="--c:var(--bronce-osc)"><span class="i">6</span><div><strong>Recompensas</strong><span>Canjea puntos por premios</span></div><b class="pg">8</b></a>
     <a href="#gastos" style="--c:var(--verde)"><span class="i">7</span><div><strong>Gastos compartidos</strong><span>Movimientos, saldos y liquidar</span></div><b class="pg">9</b></a>
     <a href="#economia-avanzada" style="--c:var(--verde)"><span class="i">8</span><div><strong>Economía en automático</strong><span>Tickets, fijos, metas e informes</span></div><b class="pg">10</b></a>
-    <a href="#finanzas" style="--c:var(--verde)"><span class="i">9</span><div><strong>Finanzas personales</strong><span>Mi cuenta y presupuestos</span></div><b class="pg">11</b></a>
-    <a href="#compra" style="--c:var(--naranja)"><span class="i">10</span><div><strong>Lista de la compra</strong><span>Listas, voz y texto pegado</span></div><b class="pg">12</b></a>
-    <a href="#widget" style="--c:var(--marca-osc)"><span class="i">11</span><div><strong>Widget y avisos</strong><span>Tu día, sin abrir la app</span></div><b class="pg">13</b></a>
-    <a href="#configuracion" style="--c:var(--texto-2)"><span class="i">12</span><div><strong>Configuración</strong><span>Hogares, usuarios y ajustes</span></div><b class="pg">14</b></a>
-    <a href="#hogarplus" style="--c:var(--bronce-osc)"><span class="i">13</span><div><strong>HogarPlus</strong><span>Gratis frente a Plus</span></div><b class="pg">15</b></a>
-    <a href="#ayuda" style="--c:var(--marca-osc)"><span class="i">?</span><div><strong>Preguntas frecuentes</strong><span>Dudas habituales y contacto</span></div><b class="pg">16</b></a>
+    <a href="#finanzas" style="--c:var(--verde)"><span class="i">9</span><div><strong>Finanzas personales</strong><span>Mi cuenta, ahorros y presupuestos</span></div><b class="pg">11</b></a>
+    <a href="#utilidades" style="--c:#0f8a8a"><span class="i">10</span><div><strong>Utilidades del hogar</strong><span>Luz, gasolineras y compañías</span></div><b class="pg">12</b></a>
+    <a href="#compra" style="--c:var(--naranja)"><span class="i">11</span><div><strong>Lista de la compra</strong><span>Listas, voz y texto pegado</span></div><b class="pg">13</b></a>
+    <a href="#calendario" style="--c:#2f62b8"><span class="i">12</span><div><strong>Calendario del hogar</strong><span>Eventos, cumpleaños y widgets</span></div><b class="pg">14</b></a>
+    <a href="#familia" style="--c:#c2477a"><span class="i">13</span><div><strong>Modo familia</strong><span>Hijos, tareas y modo infantil</span></div><b class="pg">15</b></a>
+    <a href="#widget" style="--c:var(--marca-osc)"><span class="i">14</span><div><strong>Widget y avisos</strong><span>Tu día, sin abrir la app</span></div><b class="pg">16</b></a>
+    <a href="#configuracion" style="--c:var(--texto-2)"><span class="i">15</span><div><strong>Configuración</strong><span>Hogares, usuarios y ajustes</span></div><b class="pg">17</b></a>
+    <a href="#hogarplus" style="--c:var(--bronce-osc)"><span class="i">16</span><div><strong>HogarPlus</strong><span>Gratis frente a Plus</span></div><b class="pg">18</b></a>
+    <a href="#ayuda" style="--c:var(--marca-osc)"><span class="i">?</span><div><strong>Preguntas frecuentes</strong><span>Dudas habituales y contacto</span></div><b class="pg">19</b></a>
   </nav>
 
   <h3 style="font-size:13pt;margin:5mm 0 2mm">Mapa de la app</h3>
   <p>La barra inferior te lleva a las cuatro secciones. El botón central <strong>+</strong> cambia según dónde estés: crea lo propio de cada pantalla. Configuración está en el engranaje de la cabecera.</p>
 
   <!-- Infografía: barra de navegación -->
-  <svg viewBox="0 0 640 250" width="100%" role="img" aria-label="Mapa de navegación de HogarGo">
+  <svg viewBox="0 0 640 250" width="86%" style="margin:0 auto" role="img" aria-label="Mapa de navegación de HogarGo">
     <defs>
       <linearGradient id="gBarra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f8fd"/><stop offset="1" stop-color="#e2e9f5"/></linearGradient>
       <linearGradient id="gFab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a89bd"/><stop offset="1" stop-color="#3a557f"/></linearGradient>
@@ -143,28 +148,29 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   <div class="cab"><div class="num">1</div><div><h2>Primeros pasos</h2><div class="sub">De la descarga a tu hogar compartido en cuatro pasos</div></div></div>
 
   <div class="pasos">
-    <div class="paso"><div class="circ">📲<span class="n">1</span></div><h4>Crea tu cuenta</h4><p>Con tu email y contraseña o con <strong>Continúa con Google</strong>.</p></div>
+    <div class="paso"><div class="circ">📲<span class="n">1</span></div><h4>Crea tu cuenta</h4><p>Con tu email o con <strong>Continúa con Google</strong>. Indica tu fecha de nacimiento (hace falta tener 14 años).</p></div>
     <div class="paso"><div class="circ">🏠<span class="n">2</span></div><h4>Crea tu hogar</h4><p>Ponle nombre. Puedes cambiarlo después en Configuración → Hogares.</p></div>
     <div class="paso"><div class="circ">✉️<span class="n">3</span></div><h4>Invita a los demás</h4><p>Comparte un <strong>enlace de invitación</strong>: entran con un toque.</p></div>
     <div class="paso"><div class="circ">🎉<span class="n">4</span></div><h4>¡A organizar!</h4><p>Todo se sincroniza al momento en los móviles del hogar.</p></div>
   </div>
 
-  <h3 style="font-size:13pt;margin:9mm 0 3mm">Tres formas de sumar personas</h3>
-  <div class="fila">
-    <div class="tarjeta col">
-      <div style="font-size:20pt">👥</div>
-      <h3>Con cuenta sincronizada</h3>
-      <p>Cada uno usa HogarGo en su móvil. Desde <strong>Configuración → Hogares → Generar invitación</strong> compartes un enlace: basta con tocarlo. También lleva un código para <strong>Unirse a un hogar existente</strong>.</p>
+  <h3 style="font-size:13pt;margin:8mm 0 3mm">Cuatro formas de sumar personas</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">
+    <div class="tarjeta">
+      <h3>👥 Con cuenta sincronizada</h3>
+      <p style="margin:0">Cada uno usa HogarGo en su móvil. Desde <strong>Configuración → Hogares → Generar invitación</strong> compartes un enlace: basta con tocarlo. También lleva un código para <strong>Unirse a un hogar existente</strong>.</p>
     </div>
-    <div class="tarjeta col">
-      <div style="font-size:20pt">🧒</div>
-      <h3>Usuario sin cuenta</h3>
-      <p>Para peques o para quien no quiere instalar la app. En <strong>Configuración → Usuarios → Agregar usuario sin cuenta</strong>. Tú le apuntas las tareas y los gastos.</p>
+    <div class="tarjeta">
+      <h3>👤 Usuario sin cuenta</h3>
+      <p style="margin:0">Para quien no quiere instalar la app. En <strong>Configuración → Usuarios → Agregar usuario sin cuenta</strong>. Tú le apuntas las tareas y los gastos.</p>
     </div>
-    <div class="tarjeta col">
-      <div style="font-size:20pt">🙋</div>
-      <h3>Modo «Un usuario»</h3>
-      <p>¿Vives solo? Actívalo en <strong>Configuración → Modo del hogar</strong>. Inicio muestra tus tareas, la compra, el balance del mes y estadísticas.</p>
+    <div class="tarjeta">
+      <h3>🧸 Modo familia</h3>
+      <p style="margin:0">Añade a tus hijos con su edad: de 6 a 13 años tienen un perfil que gestionáis los adultos y, desde los 14, su propia cuenta. Mira la página 15.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>🙋 Modo «Un usuario»</h3>
+      <p style="margin:0">¿Vives solo? Actívalo en <strong>Configuración → Modo del hogar</strong>. Inicio muestra tus tareas, la compra, el balance del mes y estadísticas.</p>
     </div>
   </div>
 
@@ -222,7 +228,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
 
   <h3 style="font-size:13pt;margin:7mm 0 3mm">Personaliza tu Inicio</h3>
   <div class="fila">
-    <div class="tarjeta col"><h3>👁️ Elige qué ver</h3><p>Activa o desactiva cada tarjeta: ranking, racha y logros, tareas, compra, saldos, finanzas y estadísticas.</p></div>
+    <div class="tarjeta col"><h3>👁️ Elige qué ver</h3><p>Activa o desactiva cada tarjeta: ranking, racha y logros, tareas, calendario, compra, saldos, finanzas, precio de la luz y estadísticas.</p></div>
     <div class="tarjeta col"><h3>↕️ Ordena a tu gusto</h3><p>Mantén pulsada una tarjeta y arrástrala para cambiar su posición.</p></div>
     <div class="tarjeta col"><h3>👤 Cada uno, el suyo</h3><p>La configuración del Inicio es personal: no cambia la de los demás.</p></div>
   </div>
@@ -261,7 +267,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
       <ul class="marcas">
         <li><span class="b">1</span><div><strong>Crea la tarea</strong><span>Nombre, categoría y puntos. Cuanto más pesada, más puntos.</span></div></li>
         <li><span class="b">2</span><div><strong>Asígnala</strong><span>A una o varias personas, o prográmala en el planificador.</span></div></li>
-        <li><span class="b">3</span><div><strong>Márcala como hecha</strong><span>En un toque, desde el marcador de tareas: programadas o sin planificar.</span></div></li>
+        <li><span class="b">3</span><div><strong>Márcala como hecha</strong><span>En un toque, desde el marcador de tareas: programadas o sin planificar. ¿Te equivocaste? Tienes unos segundos para pulsar <strong>Deshacer</strong>.</span></div></li>
         <li><span class="b">4</span><div><strong>Suma puntos</strong><span>Los puntos van al ranking semanal y mensual del hogar.</span></div></li>
       </ul>
     </div>
@@ -289,7 +295,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
 <section class="pagina" id="planificador" style="--c:var(--lila);--cc:var(--lila-claro)">
   <div class="cab"><div class="num">4</div><div><h2>Planificador e historial</h2><div class="sub">Programa tareas recurrentes y revisa quién hizo qué</div></div></div>
 
-  <p class="entrada">El planificador tiene tres bloques. Cuando terminas, las tareas aparecen en el calendario de asignaciones de cada persona y en el Inicio.</p>
+  <p class="entrada">El planificador tiene tres bloques. Abajo, una píldora te dice cuántas asignaciones salen; guárdalo con el <strong>botón central</strong>. Las tareas aparecen en el calendario de asignaciones de cada persona, en el Inicio y, si lo activas, en el calendario del hogar.</p>
   <div class="pasos">
     <div class="paso"><div class="circ">📅<span class="n">1</span></div><h4>Cuándo</h4><p>Días de la semana o selección de días concretos.</p></div>
     <div class="paso"><div class="circ">🙋<span class="n">2</span></div><h4>Quién</h4><p>Selecciona a los usuarios.</p></div>
@@ -331,7 +337,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     <div class="col">
       <div class="tarjeta" style="background:var(--bronce-claro);border-color:#e6d6bf">
         <h3>✨ Reparto automático <span class="etiqueta" style="background:#fff">PLUS</span></h3>
-        <p>Elige al menos dos personas y actívalo en <strong>Quién</strong>. Cada tarea va a una sola persona: la que menos puntos lleva acumulados. Si hay empate, se turnan.</p>
+        <p>Elige al menos dos personas y actívalo en <strong>Quién</strong>. Cada tarea va a una sola persona: la que menos puntos lleva, contando también lo que ya tiene pendiente. Si hay empate, se turnan.</p>
         <img src="/manual/img/tareas_reparto.webp" alt="Interruptor de reparto automático en el planificador" style="width:100%;border-radius:3mm;margin-top:1.5mm">
       </div>
     </div>
@@ -510,7 +516,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
 
 <!-- ================= ECONOMÍA EN AUTOMÁTICO ================= -->
 <section class="pagina" id="economia-avanzada" style="--c:var(--verde);--cc:var(--verde-claro)">
-  <div class="cab"><div class="num">8</div><div><h2>Economía en automático <span class="etiqueta" style="vertical-align:middle">PLUS</span></h2><div class="sub">Menos teclear: tickets, gastos fijos, metas e informes</div></div></div>
+  <div class="cab"><div class="num">8</div><div><h2>Economía en automático <span class="etiqueta" style="vertical-align:middle">PLUS</span></h2><div class="sub">Menos teclear: tickets, gastos fijos, categorías, metas e informes</div></div></div>
 
   <div class="fila" style="gap:5mm;align-items:stretch">
     <div class="tarjeta col">
@@ -581,44 +587,106 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     </g>
   </svg>
 
-  <div class="fila mt" style="gap:4mm">
-    <div class="tarjeta col"><h3>🏦 Mi cuenta</h3><p>El saldo con el que empiezas el mes. Pasa solo de un mes al siguiente; si no cuadra, corrígelo con el <strong>lápiz</strong>.</p></div>
-    <div class="tarjeta col"><h3>💼 Ingreso estimado</h3><p>Tu ingreso mensual. Se repite cada mes hasta que lo cambies.</p></div>
-    <div class="tarjeta col"><h3>🏠 Tu parte del hogar</h3><p>Lo que pagas en gastos compartidos se suma solo a tus finanzas.</p></div>
+  <div class="fila mt" style="gap:7mm;align-items:center">
+    <div class="col" style="flex:1.15">
+      <img src="/tutoriales/economia3.webp" alt="Tarjeta personal de noviembre: 157,70 euros gastados; Mi cuenta, Ingreso estimado y Balance del mes tras el candado, y Mis ahorros" style="width:100%;border-radius:3mm;border:1px solid var(--borde)">
+    </div>
+    <div class="col">
+      <ul class="marcas">
+        <li><span class="b">🛍️</span><div><strong>Gastado, a la vista</strong><span>Lo que llevas gastado este mes, siempre visible.</span></div></li>
+        <li><span class="b">🔒</span><div><strong>Solo lo ves tú</strong><span>Tu cuenta, el ingreso, el balance y tus ahorros van tras el candado. Toca el <strong>ojo</strong> para enseñarlos.</span></div></li>
+        <li><span class="b">✏️</span><div><strong>El lápiz</strong><span>Pon al día tu cuenta si no cuadra con el banco, o tu ingreso estimado.</span></div></li>
+        <li><span class="b">🐷</span><div><strong>Mis ahorros</strong><span>Tus cuentas de ahorro, con lo que aportas a las metas del hogar.</span></div></li>
+      </ul>
+    </div>
   </div>
 
-  <div class="fila mt" style="gap:8mm;align-items:center">
+  <div class="fila mt" style="gap:7mm;align-items:center">
     <div class="col">
-      <h3 style="font-size:13pt;margin:0 0 3mm">Presupuestos por categoría</h3>
-      <p>Fija con el lápiz un <strong>límite de gasto por categoría</strong>. El anillo muestra cuánto llevas y se pone en <strong style="color:var(--rojo)">rojo</strong> si te pasas.</p>
-      <!-- Infografía: anillos de presupuesto -->
-      <svg viewBox="0 0 330 130" width="100%" role="img" aria-label="Tres anillos de presupuesto: comida 45 por ciento, ocio 80 por ciento, ropa 112 por ciento en rojo">
-        <g font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" fill="none" stroke-width="11" transform="rotate(0)">
-          <circle cx="55" cy="55" r="40" stroke="#e0f3ec"/>
-          <circle cx="55" cy="55" r="40" stroke="#1d9e75" stroke-dasharray="113 252" transform="rotate(-90 55 55)" stroke-linecap="round"/>
-          <circle cx="165" cy="55" r="40" stroke="#f6ecdc"/>
-          <circle cx="165" cy="55" r="40" stroke="#ba7517" stroke-dasharray="201 252" transform="rotate(-90 165 55)" stroke-linecap="round"/>
-          <circle cx="275" cy="55" r="40" stroke="#c0392b"/>
-          <g stroke="none">
-            <text x="55" y="61" font-size="17" font-weight="800" fill="#1f2e47">45%</text>
-            <text x="165" y="61" font-size="17" font-weight="800" fill="#1f2e47">80%</text>
-            <text x="275" y="61" font-size="17" font-weight="800" fill="#c0392b">112%</text>
-            <text x="55" y="122" font-size="11" fill="#4a5468">Comida</text>
-            <text x="165" y="122" font-size="11" fill="#4a5468">Ocio</text>
-            <text x="275" y="122" font-size="11" fill="#c0392b" font-weight="700">Ropa · ¡te pasas!</text>
-          </g>
+      <h3 style="font-size:13pt;margin:0 0 2mm">Presupuestos por categoría</h3>
+      <p>Fija con el lápiz un <strong>límite de gasto por categoría</strong>. Cada barra muestra lo que llevas y se pone en <strong style="color:var(--rojo)">rojo</strong> si te pasas.</p>
+      <!-- Infografía: barras de presupuesto -->
+      <svg viewBox="0 0 330 118" width="100%" role="img" aria-label="Presupuestos: comida 180 de 400 euros, ocio 96 de 120 y ropa 67 de 60, en rojo">
+        <g font-family="Plus Jakarta Sans, sans-serif">
+          <g font-size="11.5" font-weight="700" fill="#1f2e47"><text x="0" y="14">🛒 Comida</text><text x="0" y="54">🎬 Ocio</text><text x="0" y="94">👕 Ropa</text></g>
+          <g font-size="10.5" fill="#4a5468" text-anchor="end"><text x="330" y="14">180 de 400 €</text><text x="330" y="54">96 de 120 €</text><text x="330" y="94" fill="#c0392b" font-weight="700">67 de 60 € · ¡te pasas!</text></g>
+          <rect x="0" y="22" width="330" height="9" rx="4.5" fill="#e0f3ec"/><rect x="0" y="22" width="148" height="9" rx="4.5" fill="#1d9e75"/>
+          <rect x="0" y="62" width="330" height="9" rx="4.5" fill="#f6ecdc"/><rect x="0" y="62" width="264" height="9" rx="4.5" fill="#ba7517"/>
+          <rect x="0" y="102" width="330" height="9" rx="4.5" fill="#c0392b"/>
         </g>
       </svg>
-      <div class="tarjeta mt"><h3>🧮 ¿Qué cuenta como «Gastado»?</h3><p>Tus gastos personales más lo que has pagado tú en el hogar. Liquidar una deuda no cambia tu balance: lo que pagas o cobras compensa el saldo.</p></div>
     </div>
-    <div class="col-movil" style="width:58mm;flex:none"><img class="movil" src="/manual/img/06_finanzas.jpg" alt="Finanzas personales"></div>
+    <div class="col">
+      <div class="tarjeta"><h3>🧮 ¿Qué cuenta como «Gastado»?</h3><p style="margin:0">Tus gastos personales más lo que has pagado tú en el hogar. Liquidar una deuda no cambia tu balance: lo que pagas o cobras compensa el saldo.</p></div>
+      <div class="tarjeta mt" style="background:var(--bronce-claro);border-color:#e6d6bf"><h3>🏷️ Fijos y categorías <span class="etiqueta" style="background:#fff">PLUS</span></h3><p style="margin:0">Gastos personales que se repiten cada mes y <strong>categorías propias</strong> con su emoji y color: las del hogar las ve toda la casa; las personales, solo tú.</p></div>
+    </div>
   </div>
   <div class="pie"><span>Manual de HogarGo</span><span>11</span></div>
 </section>
 
+<!-- ================= UTILIDADES ================= -->
+<section class="pagina" id="utilidades" style="--c:#0f8a8a;--cc:#dff3f2">
+  <div class="cab"><div class="num">10</div><div><h2>Utilidades del hogar</h2><div class="sub">Luz, gasolineras, compañías y tiendas, en la pestaña Utilidades de Economía</div></div></div>
+
+  <!-- Infografía: precio de la luz por horas -->
+  <svg viewBox="0 0 640 196" width="100%" style="max-height:48mm;display:block;margin:0 auto" role="img" aria-label="Gráfica del precio de la luz por horas: la franja más barata es de 14 a 16 h y la más cara, por la tarde">
+    <g font-family="Plus Jakarta Sans, sans-serif">
+      <rect x="0" y="0" width="640" height="196" rx="14" fill="#dff3f2"/>
+      <text x="18" y="30" font-size="15" font-weight="800" fill="#1f2e47">⚡ Precio de la luz de hoy</text>
+      <rect x="470" y="12" width="152" height="26" rx="13" fill="#fff"/>
+      <text x="546" y="30" font-size="11.5" font-weight="700" fill="#0b8f6a" text-anchor="middle">Ahora: barata</text>
+      <g fill="#b9cfd6">
+        <rect x="24" y="116" width="18" height="40" rx="4"/><rect x="48" y="122" width="18" height="34" rx="4"/><rect x="72" y="128" width="18" height="28" rx="4"/><rect x="96" y="130" width="18" height="26" rx="4"/>
+        <rect x="120" y="124" width="18" height="32" rx="4"/><rect x="144" y="108" width="18" height="48" rx="4"/><rect x="168" y="90" width="18" height="66" rx="4"/><rect x="192" y="80" width="18" height="76" rx="4"/>
+        <rect x="216" y="92" width="18" height="64" rx="4"/><rect x="240" y="110" width="18" height="46" rx="4"/><rect x="264" y="120" width="18" height="36" rx="4"/><rect x="288" y="126" width="18" height="30" rx="4"/>
+        <rect x="384" y="122" width="18" height="34" rx="4"/><rect x="408" y="108" width="18" height="48" rx="4"/><rect x="432" y="92" width="18" height="64" rx="4"/>
+        <rect x="456" y="74" width="18" height="82" rx="4"/><rect x="480" y="64" width="18" height="92" rx="4"/><rect x="504" y="60" width="18" height="96" rx="4"/><rect x="528" y="70" width="18" height="86" rx="4"/>
+        <rect x="552" y="88" width="18" height="68" rx="4"/><rect x="576" y="104" width="18" height="52" rx="4"/><rect x="600" y="116" width="18" height="40" rx="4"/>
+      </g>
+      <rect x="330" y="56" width="48" height="108" rx="8" fill="#fff"/>
+      <rect x="333" y="134" width="18" height="22" rx="4" fill="#1d9e75"/><rect x="357" y="132" width="18" height="24" rx="4" fill="#1d9e75"/>
+      <text x="354" y="72" font-size="10.5" font-weight="800" fill="#0b8f6a" text-anchor="middle">14–16 h</text>
+      <text x="354" y="86" font-size="9.5" fill="#0b8f6a" text-anchor="middle">la más</text><text x="354" y="98" font-size="9.5" fill="#0b8f6a" text-anchor="middle">barata</text>
+      <text x="513" y="54" font-size="10" font-weight="700" fill="#c0392b" text-anchor="middle">cara</text>
+      <g font-size="10" fill="#4a5468"><text x="24" y="176">0 h</text><text x="168" y="176">6 h</text><text x="330" y="176">14 h</text><text x="476" y="176">19 h</text><text x="598" y="176">23 h</text></g>
+      <text x="18" y="52" font-size="10.5" fill="#4a5468">Toca una barra para ver su precio · mañana, desde las 20:30</text>
+    </g>
+  </svg>
+
+  <div class="fila mt" style="gap:4mm;align-items:stretch">
+    <div class="tarjeta col">
+      <h3>⚡ Precio de la luz</h3>
+      <ul>
+        <li>Precio de cada hora, el de <strong>ahora</strong> (barata, normal o cara) y la franja más barata que queda.</li>
+        <li>Los precios de <strong>mañana</strong>, en cuanto se publican.</li>
+        <li>Tarjeta <strong>Precio de la luz</strong> en el Inicio, sección Dinero.</li>
+        <li>La lavadora, el lavavajillas o el horno te muestran la franja barata al marcarlos <span class="etiqueta">PLUS</span></li>
+      </ul>
+    </div>
+    <div class="tarjeta col">
+      <h3>⛽ Gasolineras</h3>
+      <ul>
+        <li>Precios oficiales de hoy en <strong>España, Francia e Italia</strong>.</li>
+        <li>Pulsa <strong>Cerca de mí</strong> o elige la provincia; ordena por precio o distancia.</li>
+        <li>Toca una gasolinera para ver su horario y <strong>Cómo llegar</strong>.</li>
+        <li><strong>Apuntar repostaje</strong> abre el gasto ya rellenado <span class="etiqueta">PLUS</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="fila mt" style="gap:4mm;align-items:stretch">
+    <div class="tarjeta col"><h3>📇 Mis compañías</h3><p>Luz, agua, fibra, seguros o suscripciones con su <strong>nº de contrato</strong>, el teléfono de averías y la web. Los recibos se asocian solos y ves la <strong>media al mes</strong>.</p><p style="font-size:8.5pt;margin:0">3 compañías gratis · sin límite con <span class="etiqueta">PLUS</span></p></div>
+    <div class="tarjeta col"><h3>🏪 Tus tiendas</h3><p>Dónde gastáis y cuánto sale cada compra, en los últimos 3, 6 o 12 meses. Sale de vuestros gastos, sobre todo de los tickets escaneados.</p></div>
+    <div class="tarjeta col"><h3>📍 Servicios cerca</h3><p>Supermercados, farmacias, cajeros… Toca uno y se abre tu app de mapas con los que tienes alrededor.</p></div>
+  </div>
+
+  <div class="consejo mt-auto"><span class="ico">🔓</span><div>Cada herramienta aparece solo donde hay datos. La luz (PVPC de Red Eléctrica en España, mercado diario en otros países de Europa) y las gasolineras usan <strong>datos públicos oficiales</strong>. «Cerca de mí» usa tu ubicación aproximada solo en ese momento y no se guarda.</div></div>
+  <div class="pie"><span>Manual de HogarGo</span><span>12</span></div>
+</section>
+
 <!-- ================= 9. COMPRA ================= -->
 <section class="pagina" id="compra" style="--c:var(--naranja);--cc:var(--naranja-claro)">
-  <div class="cab"><div class="num">10</div><div><h2>Lista de la compra</h2><div class="sub">Listas compartidas que se actualizan en tiempo real</div></div></div>
+  <div class="cab"><div class="num">11</div><div><h2>Lista de la compra</h2><div class="sub">Listas compartidas que se actualizan en tiempo real</div></div></div>
 
   <div class="fila" style="gap:9mm">
     <div class="col">
@@ -649,12 +717,137 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   </div>
 
   <div class="consejo mt-auto"><span class="ico">💡</span><div>Desde el Inicio, la tarjeta <strong>Compra</strong> te dice cuántos artículos quedan pendientes. Tócala para ir directo a la lista.</div></div>
-  <div class="pie"><span>Manual de HogarGo</span><span>12</span></div>
+  <div class="pie"><span>Manual de HogarGo</span><span>13</span></div>
+</section>
+
+<!-- ================= CALENDARIO ================= -->
+<section class="pagina" id="calendario" style="--c:#2f62b8;--cc:#e3ecfb">
+  <div class="cab"><div class="num">12</div><div><h2>Calendario del hogar</h2><div class="sub">Citas, tareas, recibos y cumpleaños en un mismo sitio</div></div></div>
+
+  <!-- Infografía: qué llega al calendario y adónde va -->
+  <svg viewBox="0 0 640 196" width="100%" style="max-height:47mm;display:block;margin:0 auto" role="img" aria-label="Al calendario llegan tus eventos, los del hogar, las tareas planificadas, los recibos de los gastos fijos, los cumpleaños y los eventos importados; desde él salen los widgets, los avisos, la exportación a .ics y tu calendario del móvil">
+    <defs><marker id="flc" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#2f62b8"/></marker></defs>
+    <g font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#1f2e47">
+      <g>
+        <rect x="0" y="0" width="170" height="26" rx="13" fill="#e3ecfb"/><text x="14" y="17">📌 Tus eventos</text>
+        <rect x="0" y="33" width="170" height="26" rx="13" fill="#e3ecfb"/><text x="14" y="50">🏠 Eventos del hogar</text>
+        <rect x="0" y="66" width="170" height="26" rx="13" fill="#ecebfa"/><text x="14" y="83">✅ Tareas planificadas</text>
+        <rect x="0" y="99" width="170" height="26" rx="13" fill="#e0f3ec"/><text x="14" y="116">🧾 Recibos fijos</text>
+        <rect x="0" y="132" width="170" height="26" rx="13" fill="#fbe6ef"/><text x="14" y="149">🎂 Cumpleaños</text>
+        <rect x="0" y="165" width="170" height="26" rx="13" fill="#f3ece3"/><text x="14" y="182">📥 Importar .ics</text>
+      </g>
+      <g stroke="#2f62b8" stroke-width="2" fill="none" marker-end="url(#flc)">
+        <path d="M174 13 C210 13 220 80 246 92"/><path d="M174 46 C205 46 220 86 246 94"/><path d="M174 79 H246"/>
+        <path d="M174 112 C205 112 220 102 246 100"/><path d="M174 145 C205 145 222 108 246 104"/><path d="M174 178 C210 178 222 112 246 108"/>
+      </g>
+      <rect x="252" y="40" width="136" height="116" rx="18" fill="#2f62b8"/>
+      <text x="320" y="88" font-size="26" text-anchor="middle">📆</text>
+      <text x="320" y="114" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">Calendario</text>
+      <text x="320" y="132" font-size="10.5" font-weight="500" fill="#dce7fb" text-anchor="middle">Mes · Semana · Agenda</text>
+      <g stroke="#2f62b8" stroke-width="2" fill="none" marker-end="url(#flc)">
+        <path d="M392 80 C420 60 430 30 456 28"/><path d="M392 92 C425 84 435 76 456 76"/><path d="M392 104 C425 112 435 124 456 124"/><path d="M392 116 C420 140 430 170 456 172"/>
+      </g>
+      <g>
+        <rect x="462" y="14" width="178" height="28" rx="14" fill="#e8edf6"/><text x="476" y="32">📲 Widgets de hoy a mes</text>
+        <rect x="462" y="62" width="178" height="28" rx="14" fill="#e8edf6"/><text x="476" y="80">🔔 Avisos de cada evento</text>
+        <rect x="462" y="110" width="178" height="28" rx="14" fill="#e8edf6"/><text x="476" y="128">📤 Exportar a .ics</text>
+        <rect x="462" y="158" width="178" height="28" rx="14" fill="#e8edf6"/><text x="476" y="176">🗓️ A tu calendario</text>
+      </g>
+    </g>
+  </svg>
+
+  <div class="fila mt" style="gap:7mm;align-items:flex-start">
+    <div class="col-movil" style="width:54mm;flex:none"><img class="movil" style="border-radius:3mm" src="/tutoriales/calendario1.webp" alt="Calendario en vista Mes con los filtros Todo, Lo mío, Hogar, Tareas y Recibos"></div>
+    <div class="col">
+      <ul class="marcas">
+        <li><span class="b">1</span><div><strong>Mes, Semana o Agenda</strong><span>Cambia de vista arriba. Toca un día para ver lo que hay.</span></div></li>
+        <li><span class="b">2</span><div><strong>Filtros</strong><span>Todo, Lo mío, Hogar, Tareas o Recibos.</span></div></li>
+        <li><span class="b">3</span><div><strong>Recibos</strong><span>Cada gasto recurrente sale el día del cobro. Tócalo y se abre su movimiento en Economía.</span></div></li>
+        <li><span class="b">4</span><div><strong>Cumpleaños</strong><span>De todos, cada año, con aviso ese día. Se ponen en Configuración → Usuarios y en Modo familia.</span></div></li>
+      </ul>
+      <div class="tarjeta mt">
+        <h3>➕ Crea un evento</h3>
+        <p style="margin:0">Desde el <strong>+</strong> del Inicio o del calendario: tipo, día y hora (o todo el día, o varios días), si se repite y un aviso (a la hora, 15 min, 1 h o 1 día antes). Compártelo con el hogar y les llega un aviso a todos.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="font-size:13pt;margin:5mm 0 3mm">Widgets del calendario</h3>
+  <div class="fila" style="gap:4mm;align-items:flex-end">
+    <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_hoy.webp" alt="Widget Hoy y mañana" style="width:100%;max-height:38mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">Hoy y mañana</p></div>
+    <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_semana.webp" alt="Widget Semana" style="width:100%;max-height:38mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">Semana</p></div>
+    <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_mes.webp" alt="Widget Mes" style="width:100%;max-height:38mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">Mes</p></div>
+  </div>
+
+  <div class="consejo mt-auto"><span class="ico">🔄</span><div>¿Usas Google Calendar, Outlook o el iPhone? Con el botón de arriba <strong>importa un .ics</strong> (sin duplicados) o <strong>exporta</strong> el mes a .ics. En cada evento, «A mi calendario» lo añade a tu app de calendario.</div></div>
+  <div class="pie"><span>Manual de HogarGo</span><span>14</span></div>
+</section>
+
+<!-- ================= MODO FAMILIA ================= -->
+<section class="pagina" id="familia" style="--c:#c2477a;--cc:#fbe6ef">
+  <div class="cab"><div class="num">13</div><div><h2>Modo familia</h2><div class="sub">Los peques también ayudan, con las pantallas justas</div></div></div>
+
+  <p class="entrada">Quien creó el hogar lo activa en <strong>Configuración → Modo del hogar → Modo familia</strong>. Después, en <strong>Hijos</strong>, añade a cada uno con su nombre y su mes y año de nacimiento.</p>
+
+  <!-- Infografía: qué pasa según la edad -->
+  <svg viewBox="0 0 640 132" width="100%" role="img" aria-label="Según la edad: de 0 a 5 años sin perfil y tareas de Bebé para los adultos; de 6 a 13 años perfil gestionado y modo infantil; desde los 14 años cuenta propia con correo; desde los 18, como adulto en Usuarios">
+    <g font-family="Plus Jakarta Sans, sans-serif">
+      <rect x="0" y="40" width="640" height="10" rx="5" fill="#f3d3e1"/>
+      <rect x="0" y="40" width="190" height="10" rx="5" fill="#e9a8c4"/><rect x="190" y="40" width="210" height="10" fill="#d4719b"/><rect x="400" y="40" width="140" height="10" fill="#c2477a"/><rect x="540" y="40" width="100" height="10" rx="5" fill="#8e2f57"/>
+      <g font-size="12" font-weight="800" fill="#1f2e47"><text x="0" y="28">0–5 años</text><text x="190" y="28">6–13 años</text><text x="400" y="28">14–17 años</text><text x="540" y="28">18 o más</text></g>
+      <g font-size="22"><text x="0" y="82">👶</text><text x="190" y="82">🧒</text><text x="400" y="82">🧑</text><text x="540" y="82">🧔</text></g>
+      <g font-size="10.5" fill="#4a5468">
+        <text x="30" y="72" font-weight="700" fill="#1f2e47">Sin perfil</text><text x="0" y="100">Las tareas de Bebé son</text><text x="0" y="114">para los adultos que los cuidan</text>
+        <text x="220" y="72" font-weight="700" fill="#1f2e47">Perfil gestionado</text><text x="190" y="100">Lo crean los adultos.</text><text x="190" y="114">Tareas de Peques y modo infantil</text>
+        <text x="430" y="72" font-weight="700" fill="#1f2e47">Cuenta propia</text><text x="400" y="100">Con su correo y un</text><text x="400" y="114">código de invitación</text>
+        <text x="570" y="72" font-weight="700" fill="#1f2e47">Adulto</text><text x="540" y="100">Se añade desde</text><text x="540" y="114">Usuarios</text>
+      </g>
+    </g>
+  </svg>
+
+  <div class="fila mt" style="gap:4mm;align-items:stretch">
+    <div class="tarjeta col" style="display:flex;gap:4mm;align-items:flex-start">
+      <img src="/manual/img/tareas_bebe.webp" alt="" style="width:16mm;height:16mm;flex:none">
+      <div><h3>Tareas de Bebé</h3><p style="margin:0">Dar la toma, cambiar el pañal, el baño, la papilla, ir al pediatra… Para repartir entre los adultos.</p></div>
+    </div>
+    <div class="tarjeta col" style="display:flex;gap:4mm;align-items:flex-start">
+      <img src="/manual/img/tareas_peques.webp" alt="" style="width:16mm;height:16mm;flex:none">
+      <div><h3>Tareas de Peques</h3><p style="margin:0">Hacer la cama, recoger los juguetes, los deberes… <strong>Leer o jugar al aire libre</strong> puntúan más.</p></div>
+    </div>
+  </div>
+
+  <h3 style="font-size:13pt;margin:5mm 0 3mm">Modo infantil, de 6 a 13 años</h3>
+  <div class="fila" style="gap:6mm;align-items:center">
+    <div class="col">
+      <p>En <strong>Hijos</strong>, pulsa <strong>Modo infantil</strong> en el móvil que vaya a usar el peque. Verá una pantalla sencilla con cinco pestañas:</p>
+      <ul class="marcas">
+        <li><span class="b">✅</span><div><strong>Tareas</strong><span>Las suyas de hoy, para marcarlas.</span></div></li>
+        <li><span class="b">🌙</span><div><strong>Rutinas</strong><span>De mañana y de noche, paso a paso, con temporizador para los dientes.</span></div></li>
+        <li><span class="b">🐶</span><div><strong>Mascota</strong><span>Sube de nivel con las tareas y gana complementos.</span></div></li>
+        <li><span class="b">🎁</span><div><strong>Premios</strong><span>Metas que ponéis los adultos y un álbum de pegatinas.</span></div></li>
+        <li><span class="b">💬</span><div><strong>Mensajes</strong><span>«¡He terminado!», «Necesito ayuda», «Quiero un abrazo»…</span></div></li>
+      </ul>
+    </div>
+    <!-- Infografía: de la tarea del peque a la pegatina -->
+    <svg viewBox="0 0 220 250" style="width:58mm;flex:none" role="img" aria-label="El peque marca la tarea, un adulto la aprueba y suma puntos a su meta y una pegatina al álbum">
+      <defs><marker id="flf" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#c2477a"/></marker></defs>
+      <g font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle">
+        <rect x="20" y="0" width="180" height="58" rx="14" fill="#fbe6ef"/><text x="110" y="26" font-size="18">🧒 ✅</text><text x="110" y="47" font-size="11.5" font-weight="800" fill="#1f2e47">El peque la marca</text>
+        <path d="M110 60 V84" stroke="#c2477a" stroke-width="2.5" marker-end="url(#flf)"/>
+        <rect x="20" y="92" width="180" height="58" rx="14" fill="#f6ecdc"/><text x="110" y="118" font-size="18">👩 👍</text><text x="110" y="139" font-size="11.5" font-weight="800" fill="#1f2e47">Un adulto la aprueba</text>
+        <path d="M110 152 V176" stroke="#c2477a" stroke-width="2.5" marker-end="url(#flf)"/>
+        <rect x="20" y="184" width="180" height="62" rx="14" fill="#e0f3ec"/><text x="110" y="210" font-size="18">⭐ 🖼️</text><text x="110" y="232" font-size="11" font-weight="800" fill="#1f2e47">Puntos para su meta</text><text x="110" y="244" font-size="9.5" fill="#4a5468">y una pegatina nueva</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="consejo mt-auto" style="background:var(--rojo-claro);color:#7a2a20;align-items:flex-start"><span class="ico">📵</span><div><strong style="color:#7a2a20">Uso responsable de las pantallas.</strong> Antes de los 2 años, mejor sin pantallas; de 2 a 5, como mucho una hora al día y con un adulto. Acompaña a los peques, nada de móviles en las comidas ni antes de dormir, y para salir del modo infantil hace falta un <strong style="color:#7a2a20">PIN de adulto</strong>. Basado en las recomendaciones de la OMS y la Asociación Española de Pediatría.</div></div>
+  <div class="pie"><span>Manual de HogarGo</span><span>15</span></div>
 </section>
 
 <!-- ================= WIDGET Y AVISOS ================= -->
 <section class="pagina" id="widget" style="--c:var(--marca-osc)">
-  <div class="cab"><div class="num">11</div><div><h2>Widget y avisos</h2><div class="sub">Lo importante del día, sin abrir la app</div></div></div>
+  <div class="cab"><div class="num">14</div><div><h2>Widget y avisos</h2><div class="sub">Lo importante del día, sin abrir la app</div></div></div>
 
   <div class="fila" style="gap:9mm;align-items:center">
     <div class="col">
@@ -685,6 +878,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
         <li>Arrastra <strong>Resumen del hogar</strong> donde quieras.</li>
       </ol>
       <p class="mt" style="font-size:9pt">Si aparece vacío, abre HogarGo una vez para cargar tu resumen.</p>
+      <p style="font-size:9pt">También hay <strong>widgets del calendario</strong>: hoy y mañana, día, semana y mes (página 14).</p>
     </div>
   </div>
 
@@ -697,20 +891,20 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     <div class="tarjeta"><h3>🏠 Actividad del hogar</h3><p>Tareas registradas, gastos, liquidaciones y artículos añadidos a la compra. Elige cuáles recibir.</p></div>
     <div class="tarjeta"><h3>🗓️ Resumen del mes</h3><p>Al empezar el mes, aviso de que tu resumen del mes anterior está listo.</p></div>
   </div>
-  <div class="pie"><span>Manual de HogarGo</span><span>13</span></div>
+  <div class="pie"><span>Manual de HogarGo</span><span>16</span></div>
 </section>
 
 <!-- ================= 10. CONFIGURACIÓN ================= -->
 <section class="pagina" id="configuracion" style="--c:#6b7383">
-  <div class="cab"><div class="num">12</div><div><h2>Configuración</h2><div class="sub">Se abre con el engranaje de la cabecera del Inicio</div></div></div>
+  <div class="cab"><div class="num">15</div><div><h2>Configuración</h2><div class="sub">Se abre con el engranaje de la cabecera del Inicio</div></div></div>
 
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">
     <div class="tarjeta"><h3>🏠 Hogares</h3><ul><li>Cambia de hogar, renómbralo o crea uno nuevo.</li><li><strong>Generar invitación</strong>: enlace y código para que otros se unan.</li><li><strong>Unirse a un hogar existente</strong> con un código.</li><li>Abandona o elimina un hogar.</li></ul></div>
     <div class="tarjeta"><h3>👥 Usuarios</h3><ul><li>Edita nombres y elige avatar o foto de perfil.</li><li>Agrega usuarios sin cuenta.</li><li>Consulta puntos, tareas y el calendario de asignaciones de cada uno.</li></ul></div>
-    <div class="tarjeta"><h3>🧭 Modo del hogar</h3><ul><li><strong>Compartida</strong>: varias personas, con ranking y saldos.</li><li><strong>Un usuario</strong>: solo tú, tareas, compra y finanzas.</li><li>Elige y ordena los módulos del Inicio.</li></ul></div>
-    <div class="tarjeta"><h3>⚙️ Opciones generales</h3><ul><li>Tema <strong>claro u oscuro</strong> y <strong>color de acento</strong> <span class="etiqueta">PLUS</span>.</li><li>Notificaciones de tareas, economía y compra.</li><li>Recordatorio diario de tareas.</li><li>Idioma de la aplicación.</li><li>Restaurar valores iniciales y eliminar tu cuenta.</li></ul></div>
+    <div class="tarjeta"><h3>🧭 Modo del hogar</h3><ul><li><strong>Compartida</strong>: varias personas, con ranking y saldos.</li><li><strong>Un usuario</strong>: solo tú, tareas, compra y finanzas.</li><li><strong>Modo familia</strong>: hijos, tareas de Bebé y Peques y modo infantil.</li><li>Elige y ordena los módulos del Inicio.</li></ul></div>
+    <div class="tarjeta"><h3>⚙️ Opciones generales</h3><ul><li>Tema <strong>claro u oscuro</strong> y <strong>personalización de colores</strong> <span class="etiqueta">PLUS</span>.</li><li>Notificaciones de tareas, economía y compra.</li><li>Recordatorio diario de tareas.</li><li>Idioma de la aplicación.</li><li>Restaurar valores iniciales y eliminar tu cuenta.</li></ul></div>
     <div class="tarjeta"><h3>📊 Estadísticas <span class="etiqueta">PLUS</span></h3><p>Análisis detallado de tareas y economía. Desde aquí exportas los informes en PDF o CSV.</p></div>
-    <div class="tarjeta"><h3>🎓 Tutoriales y Acerca de</h3><p>Repite los tutoriales de cada sección. En Acerca de: contacto, Instagram y valorar la app.</p></div>
+    <div class="tarjeta"><h3>🎓 Tutoriales y Acerca de</h3><p>Repite los tutoriales de cada sección. En Acerca de: contacto, valorar la app, este manual y las páginas legales.</p></div>
   </div>
 
   <h3 style="font-size:13pt;margin:7mm 0 3mm">Disponible en 9 idiomas</h3>
@@ -719,15 +913,15 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   </div>
 
   <div class="consejo mt-auto" style="background:var(--rojo-claro);color:#7a2a20"><span class="ico">⚠️</span><div><strong style="color:#7a2a20">Ojo con las acciones irreversibles.</strong> Eliminar un hogar, abandonarlo, restaurar valores iniciales o eliminar tu cuenta borran los datos de forma permanente. Para eliminar la cuenta tendrás que escribir <strong style="color:#7a2a20">ELIMINAR</strong> y volver a iniciar sesión.</div></div>
-  <div class="pie"><span>Manual de HogarGo</span><span>14</span></div>
+  <div class="pie"><span>Manual de HogarGo</span><span>17</span></div>
 </section>
 
 <!-- ================= 11. HOGARPLUS ================= -->
 <section class="pagina" id="hogarplus" style="--c:var(--bronce-osc)">
-  <div class="cab"><div class="num">13</div><div><h2>HogarPlus</h2><div class="sub">Una sola suscripción para toda la casa</div></div></div>
+  <div class="cab"><div class="num">16</div><div><h2>HogarPlus</h2><div class="sub">Una sola suscripción para toda la casa</div></div></div>
 
   <!-- Infografía: uno paga, todos disfrutan -->
-  <svg viewBox="0 0 640 130" width="74%" style="margin:0 auto" role="img" aria-label="Si un miembro se hace Plus, todos los miembros del hogar disfrutan de HogarPlus">
+  <svg viewBox="0 0 640 130" width="48%" style="margin:0 auto" role="img" aria-label="Si un miembro se hace Plus, todos los miembros del hogar disfrutan de HogarPlus">
     <defs><linearGradient id="gPlus" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9be96"/><stop offset="1" stop-color="#9b7a52"/></linearGradient>
       <marker id="flb" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#9b7a52"/></marker></defs>
     <g font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle">
@@ -748,37 +942,37 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   </svg>
 
   <h3 style="font-size:13pt;margin:4mm 0 2mm">Gratis frente a Plus</h3>
-  <table class="comp">
+  <table class="comp" style="font-size:9pt">
     <thead><tr><th>Función</th><th class="gratis">Gratis</th><th class="plus">⭐ Plus</th></tr></thead>
     <tbody>
       <tr><td>Tareas, puntos, ranking y planificador semanal y mensual</td><td class="gratis si">✓</td><td class="plus si">✓</td></tr>
       <tr><td>Logros, rachas y reto del hogar</td><td class="gratis si">✓</td><td class="plus si">✓</td></tr>
       <tr><td>Gastos compartidos y finanzas personales</td><td class="gratis si">✓</td><td class="plus si">✓</td></tr>
       <tr><td>Compra por voz, widget y recordatorios</td><td class="gratis si">✓</td><td class="plus si">✓</td></tr>
-      <tr><td>Personas por hogar · hogares · listas de la compra</td><td class="gratis">2 · 1 · 1</td><td class="plus"><strong>Sin límite</strong></td></tr>
+      <tr><td>Calendario, modo familia, precio de la luz y gasolineras</td><td class="gratis si">✓</td><td class="plus si">✓</td></tr>
+      <tr><td>Personas · hogares · listas de la compra · compañías</td><td class="gratis">2 · 1 · 1 · 3</td><td class="plus"><strong>Sin límite</strong></td></tr>
       <tr><td>Historial de registros y asignaciones</td><td class="gratis">30 días</td><td class="plus"><strong>Completo</strong></td></tr>
-      <tr><td>Repetir la planificación todo el año</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
-      <tr><td>Reparto automático y justo de tareas</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
+      <tr><td>Planificar todo el año y reparto automático de tareas</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
       <tr><td>Recompensas canjeables con puntos</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
       <tr><td>Escanear tickets</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
-      <tr><td>Gastos que se repiten cada mes</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
+      <tr><td>Gastos que se repiten cada mes, del hogar y personales</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
       <tr><td>Metas de ahorro del hogar</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
+      <tr><td>Franja de luz más barata en las tareas · repostaje de un toque</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
       <tr><td>Informes mensuales y anuales en PDF y CSV</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
-      <tr><td>Estadísticas avanzadas y resumen del mes</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
-      <tr><td>Colores de acento</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
+      <tr><td>Estadísticas avanzadas y resumen completo de cada mes</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
+      <tr><td>Categorías personalizadas y personalización de colores</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
     </tbody>
   </table>
 
-  <h3 style="font-size:13pt;margin:5mm 0 2mm">Planes disponibles</h3>
+  <h3 style="font-size:13pt;margin:3.5mm 0 2mm">Planes disponibles</h3>
   <div class="fila" style="gap:3.5mm">
     <div class="tarjeta col" style="text-align:center"><h3>Mensual</h3><p style="font-size:8.8pt">Renovación cada mes</p></div>
     <div class="tarjeta col" style="text-align:center"><h3>6 meses</h3><p style="font-size:8.8pt">Renovación semestral, con ahorro</p></div>
     <div class="tarjeta col" style="text-align:center"><h3>Anual</h3><p style="font-size:8.8pt">Renovación anual, el mayor ahorro</p></div>
     <div class="tarjeta col" style="text-align:center;background:var(--bronce-claro);border-color:#e6d6bf"><h3>Para siempre</h3><p style="font-size:8.8pt">Pago único, de por vida</p></div>
   </div>
-  <p style="font-size:8.8pt;margin:2.5mm 0 0">Los precios y las pruebas gratis disponibles aparecen en la app según tu país. Las compras se gestionan con Google Play. Si cambias de móvil, usa <strong>Restaurar compras</strong>.</p>
-  <div class="consejo mt-auto"><span class="ico">ℹ️</span><div>Si el plan termina, no pierdes nada: las funciones Plus se bloquean y, si tenías varios hogares, la app vuelve a tu primer hogar. Puedes renovarlo cuando quieras.</div></div>
-  <div class="pie"><span>Manual de HogarGo</span><span>15</span></div>
+  <div class="consejo mt-auto"><span class="ico">ℹ️</span><div>Precios y pruebas gratis según tu país, con Google Play; si cambias de móvil, usa <strong>Restaurar compras</strong>. Si el plan termina, no pierdes nada: las funciones Plus se bloquean y, si tenías varios hogares, la app vuelve al primero.</div></div>
+  <div class="pie"><span>Manual de HogarGo</span><span>18</span></div>
 </section>
 
 <!-- ================= 12. FAQ ================= -->
@@ -792,7 +986,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
       <div class="q">¿Cómo me uno al hogar de otra persona?</div>
       <div class="a">Pídele el enlace de invitación y tócalo. O, con el código, ve a Configuración → Hogares → «Unirse a un hogar existente» y escribe tu nombre.</div>
       <div class="q">Me he equivocado al marcar una tarea.</div>
-      <div class="a">Ve al Historial: toca el registro para editarlo o deslízalo a la izquierda para borrarlo. Los puntos se recalculan.</div>
+      <div class="a">Pulsa «Deshacer» justo después, o en el Historial toca el registro para editarlo o deslízalo para borrarlo.</div>
       <div class="q">¿Los puntos extra del reto cuentan en el ranking?</div>
       <div class="a">No. Solo sirven para canjear recompensas: no cuentan para el ranking ni para tu nivel. Y canjear tampoco los baja.</div>
       <div class="q">¿Qué pasa si «Mi cuenta» no coincide con mi banco?</div>
@@ -803,8 +997,8 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
       <div class="a">Sí. HogarPlus se activa en el hogar y lo disfrutan todos sus miembros.</div>
       <div class="q">He cambiado de móvil, ¿pierdo mis datos?</div>
       <div class="a">No. Inicia sesión con la misma cuenta y todo estará ahí. Si tenías HogarPlus, pulsa «Restaurar compras».</div>
-      <div class="q">¿Puedo usar HogarGo yo solo?</div>
-      <div class="a">Claro. Activa el modo «Un usuario» en Configuración → Modo del hogar.</div>
+      <div class="q">¿Cuándo pongo la lavadora?</div>
+      <div class="a">Mira la franja más barata en Economía → Utilidades → Precio de la luz.</div>
       <div class="q">¿Cómo mantengo la racha?</div>
       <div class="a">Haz al menos una tarea cada día. Si un día aún no has hecho ninguna, la app te avisa para que no la pierdas.</div>
       <div class="q">¿Cómo elimino mi cuenta?</div>
@@ -827,7 +1021,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
       <div style="opacity:.92;font-size:10pt">Escríbenos a <a href="mailto:hogargoapp@gmail.com" style="color:#fff;font-weight:700">hogargoapp@gmail.com</a>. Y si HogarGo te resulta útil, una valoración en Google Play nos ayuda muchísimo. ⭐</div>
     </div>
   </div>
-  <div class="pie"><span>Manual de HogarGo · v1.3.6</span><span>16</span></div>
+  <div class="pie"><span>Manual de HogarGo · noviembre de 2026</span><span>19</span></div>
 </section>
 
 </main>
@@ -930,7 +1124,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   @page { size: A4; margin: 0; }
   @media print {
     body { background: #fff; }
-    .barra-web { display: none; }
+    .barra-web, body .pie-web { display: none; }
     .paginas { padding: 0; gap: 0; display: block; }
     .pagina { box-shadow: none; border-radius: 0; break-after: page; page-break-after: always; }
     .pagina:last-child { break-after: auto; page-break-after: auto; }
@@ -1043,15 +1237,15 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   .pilar span { font-size: 8.5pt; opacity: .85; line-height: 1.35; display: block; }
 
   /* ---------- Índice ---------- */
-  .indice { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 6mm; }
+  .indice { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2.5mm 3.5mm; }
   .indice a {
-    display: flex; align-items: center; gap: 3.5mm; padding: 3mm 4mm;
+    display: flex; align-items: center; gap: 2.5mm; padding: 2.5mm 3mm;
     border-radius: 3.5mm; background: var(--tarjeta); border: 1px solid var(--borde);
     text-decoration: none; color: var(--texto);
   }
-  .indice .i { width: 9mm; height: 9mm; border-radius: 2.5mm; display: grid; place-items: center; color: #fff; font-weight: 800; background: var(--c, var(--marca)); flex: none; }
-  .indice strong { font-size: 10pt; }
-  .indice span { display: block; font-size: 8.5pt; color: var(--texto-2); }
+  .indice .i { width: 8mm; height: 8mm; border-radius: 2.5mm; display: grid; place-items: center; color: #fff; font-weight: 800; background: var(--c, var(--marca)); flex: none; }
+  .indice strong { font-size: 9.5pt; line-height: 1.2; display: block; }
+  .indice span { display: block; font-size: 8pt; color: var(--texto-2); line-height: 1.3; }
   .indice .pg { margin-left: auto; font-weight: 700; color: var(--marca); font-size: 10pt; }
 
   /* ---------- Tabla Plus ---------- */
@@ -1062,6 +1256,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   table.comp th.gratis, table.comp td.gratis { text-align: center; width: 34mm; }
   table.comp thead th.plus { border-radius: 3mm 3mm 0 0; color: var(--bronce-osc); }
   table.comp tr:last-child td.plus { border-radius: 0 0 3mm 3mm; }
+  #hogarplus table.comp th, #hogarplus table.comp td { padding-top: 1.1mm; padding-bottom: 1.1mm; }
   .si { color: var(--verde); font-weight: 800; }
   .no { color: #a3acbb; }
 

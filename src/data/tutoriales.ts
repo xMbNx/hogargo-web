@@ -81,7 +81,7 @@ export const tutoriales: Tutorial[] = [
         imagen: img("tareas3"),
         titulo: "Planificador",
         descripcion:
-          "Programa tareas de manera recurrente. Elige días de la semana, usuarios y tareas para planificar. Repite la programación de manera mensual o anual.",
+          "Programa tareas que se repiten: elige los días, quién y qué tareas. Abajo ves cuántas asignaciones salen; guárdalo con el botón central. Se repite cada mes o, con HogarPlus, todo el año.",
       },
       {
         imagen: img("tareas_reparto"),
@@ -137,13 +137,13 @@ export const tutoriales: Tutorial[] = [
         imagen: img("economia3"),
         titulo: "Tus finanzas personales",
         descripcion:
-          "«Mi cuenta» es el saldo con el que empiezas el mes; se arrastra solo de un mes a otro y puedes corregirlo con el lápiz. «Ingreso est.» es tu ingreso mensual (p. ej. la nómina) y se repite cada mes hasta que lo cambies. Balance del mes = Mi cuenta + Ingreso est. − Gastado ± lo que te deben o debes en el hogar.",
+          "Lo que llevas gastado este mes está siempre a la vista. Tu cuenta, el ingreso estimado, el balance del mes y tus ahorros van tras el candado: solo los ves tú y se enseñan con el ojo. Toca el lápiz para poner al día tu cuenta o tu ingreso.",
       },
       {
         imagen: img("economia4"),
         titulo: "Presupuesto mensual",
         descripcion:
-          "En la pestaña Personal, fija con el lápiz un límite de gasto por categoría. El anillo muestra qué porcentaje llevas gastado y se pone en rojo si te pasas.",
+          "Fija con el lápiz un límite de gasto por categoría. Cada tarjeta muestra lo que llevas, el límite y una barra que se pone en rojo si te pasas.",
       },
       {
         imagen: img("economia_informe"),
@@ -239,7 +239,7 @@ export const tutoriales: Tutorial[] = [
         imagen: img("calendario3"),
         titulo: "Apunta lo que quieras",
         descripcion:
-          "Médico, recibos, cumpleaños, excursiones… Elige categoría, hora, si se repite y un aviso para que no se te pase.",
+          "Médico, recibos, cumpleaños, excursiones… Elige el tipo, el día y la hora, si se repite y un aviso para que no se te pase.",
       },
       {
         imagen: img("calendario4"),
@@ -251,7 +251,7 @@ export const tutoriales: Tutorial[] = [
         imagen: img("calendario5"),
         titulo: "Los cumpleaños, solos",
         descripcion:
-          "Pon el cumpleaños de cada persona en Configuración › Usuarios, y el de los peques en Modo familia. Sale cada año en el calendario y avisa ese mismo día.",
+          "Pon tu cumpleaños al crear la cuenta o en Configuración › Usuarios, y el de los peques en Modo familia. Sale cada año en el calendario y avisa ese mismo día.",
       },
       {
         imagen: img("calendario6"),
@@ -271,8 +271,9 @@ export const funciones = [
   { icono: "📆", titulo: "Calendario del hogar", texto: "Citas, recibos, cumpleaños y tareas en un solo calendario, con avisos, widgets e importar o exportar .ics." },
   { icono: "🧸", titulo: "Modo familia", texto: "Perfiles de los hijos por edades, tareas de Bebé y Peques y un modo infantil con rutinas, mascota y premios." },
   { icono: "💶", titulo: "Gastos compartidos", texto: "Quién paga y entre quién se reparte. HogarGo calcula quién debe a quién para liquidar." },
-  { icono: "🧾", titulo: "Economía en automático", texto: "Escanea tickets, repite los gastos fijos y ahorrad juntos con metas del hogar. (HogarPlus)" },
-  { icono: "💼", titulo: "Finanzas personales", texto: "Tu cuenta mes a mes, ingreso estimado y presupuestos por categoría." },
+  { icono: "🧾", titulo: "Economía en automático", texto: "Escanea tickets, repite los gastos fijos, crea vuestras categorías y ahorrad juntos con metas del hogar. (HogarPlus)" },
+  { icono: "⚡", titulo: "Utilidades del hogar", texto: "Precio de la luz por horas, gasolineras más baratas, tus compañías con su contrato a mano y lo que gastáis en cada tienda." },
+  { icono: "💼", titulo: "Finanzas personales", texto: "Tu cuenta, tu ingreso y tus ahorros tras un candado, con presupuestos por categoría." },
   { icono: "📊", titulo: "Estadísticas e informes", texto: "Análisis de tareas y gastos, e informes del mes o del año en PDF y CSV. (HogarPlus)" },
   { icono: "🛒", titulo: "Lista de la compra", texto: "Listas compartidas en tiempo real. Dicta lo que falta o pega la lista que te han mandado." },
   { icono: "📲", titulo: "Widget y avisos", texto: "Tus tareas, la compra, tu saldo y el calendario en la pantalla del móvil, con recordatorio diario." },

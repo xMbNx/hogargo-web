@@ -1,6 +1,6 @@
 ---
 const email = "hogargoapp@gmail.com";
-const actualizacion = "8 de noviembre de 2026";
+const actualizacion = "14 de noviembre de 2026";
 const title = "Política de privacidad | HogarGo";
 const description =
   "Qué datos trata HogarGo, para qué los usa, con quién los comparte y cómo puedes ejercer tus derechos o eliminar tus datos.";
@@ -80,7 +80,12 @@ const description =
         <li>Listas de la compra y productos.</li>
         <li>
           Movimientos de economía compartida (gastos, pagos, saldos) y, si usas esa función,
-          finanzas personales: cuenta, ingresos, movimientos y presupuestos.
+          finanzas personales: cuenta, ingresos, movimientos, presupuestos, cuentas de ahorro,
+          gastos recurrentes y categorías propias.
+        </li>
+        <li>
+          Compañías del hogar que añadas en Utilidades (nombre, tipo, nº de contrato, teléfono, web y
+          notas).
         </li>
         <li>
           Eventos del calendario (título, fecha, hora, repetición, aviso y nota) y, si los indicas,
@@ -94,8 +99,9 @@ const description =
         <li>Ajustes de la app (idioma, paneles visibles, modo del hogar, etc.).</li>
       </ul>
       <p>
-        Al crear una cuenta te pedimos tu mes y año de nacimiento solo para comprobar la edad mínima;
-        esa fecha no se guarda.
+        Al crear una cuenta te pedimos tu fecha de nacimiento para comprobar la edad mínima. Solo
+        guardamos el día y el mes, para mostrar tu cumpleaños en el calendario del hogar; el año no
+        se guarda.
       </p>
 
       <h3>Datos técnicos y de uso</h3>
@@ -120,18 +126,36 @@ const description =
         activar o restaurar HogarPlus en tu hogar.
       </p>
 
+      <h3>Ubicación aproximada</h3>
+      <p>
+        Solo si pulsas <strong>«Cerca de mí»</strong> en Gasolineras, la app pide permiso de
+        <strong>ubicación aproximada</strong> para saber tu provincia y ordenar las gasolineras por
+        distancia. Se usa en el móvil en ese momento y <strong>no se guarda</strong> ni se envía a
+        nuestros servidores (Android puede usar los servicios de Google para traducir la posición en
+        una provincia). Si no das el permiso, eliges la provincia a mano. En «Servicios cerca», la
+        búsqueda la hace tu app de mapas.
+      </p>
+
+      <h3>Datos públicos que descarga la app</h3>
+      <p>
+        Para el precio de la luz y las gasolineras, la app descarga datos abiertos oficiales (Red
+        Eléctrica, Energy-Charts, el Ministerio para la Transición Ecológica y los equivalentes de
+        Francia e Italia). Esas consultas no llevan tus datos personales.
+      </p>
+
       <h3>Datos que NO recogemos</h3>
       <p>
-        No accedemos a tu ubicación, contactos, micrófono, cámara, calendario del móvil ni archivos
-        del dispositivo. Solo se lee el archivo .ics que tú eliges al importar eventos, y al añadir
-        un evento a tu calendario se abre tu app de calendario para que lo guardes tú. Los permisos
-        que usa la app son: acceso a Internet, estado de la red y envío de notificaciones.
+        No accedemos a tus contactos, micrófono, cámara, calendario del móvil ni archivos del
+        dispositivo. Solo se lee el archivo .ics que tú eliges al importar eventos, y al añadir un
+        evento a tu calendario se abre tu app de calendario para que lo guardes tú. Los permisos que
+        usa la app son: acceso a Internet, estado de la red, ubicación aproximada (solo al pulsar
+        «Cerca de mí») y envío de notificaciones.
       </p>
 
       <h2 id="finalidad">3. Para qué usamos los datos</h2>
       <ul>
         <li>Crear tu cuenta, identificarte y sincronizar tu hogar entre los dispositivos de sus miembros.</li>
-        <li>Ofrecer las funciones de la app: tareas, compras, economía, planificador, calendario y modo familia.</li>
+        <li>Ofrecer las funciones de la app: tareas, compras, economía, utilidades, planificador, calendario y modo familia.</li>
         <li>Enviar notificaciones relacionadas con tu hogar.</li>
         <li>Activar y comprobar las compras de HogarPlus.</li>
         <li>Mejorar la app, detectar errores y entender qué funciones se usan (estadísticas agregadas).</li>
@@ -158,8 +182,9 @@ const description =
         </li>
         <li>
           <strong>Otros miembros de tu hogar:</strong> lo que registras en un hogar compartido
-          (tareas, compras, gastos, nombre y avatar) es visible para sus miembros. Tus finanzas
-          personales son privadas y no se muestran al resto del hogar.
+          (tareas, compras, gastos, compañías, eventos compartidos, nombre y avatar) es visible para
+          sus miembros. Tus finanzas personales, tus ahorros, tus categorías personales y tus eventos
+          privados no se muestran al resto del hogar.
         </li>
       </ul>
       <p>También podemos comunicar datos si una autoridad competente nos lo exige legalmente.</p>

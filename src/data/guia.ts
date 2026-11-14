@@ -41,6 +41,8 @@ export const comparativa: { funcion: string; gratis: string; plus: string }[] = 
   { funcion: "Compra por voz, widget y recordatorios", gratis: "✓", plus: "✓" },
   { funcion: "Calendario del hogar, cumpleaños y widgets del calendario", gratis: "✓", plus: "✓" },
   { funcion: "Modo familia y modo infantil", gratis: "✓", plus: "✓" },
+  { funcion: "Precio de la luz, gasolineras, servicios cerca y tus tiendas", gratis: "✓", plus: "✓" },
+  { funcion: "Compañías del hogar (luz, agua, fibra…)", gratis: "3", plus: "Sin límite" },
   { funcion: "Personas por hogar", gratis: "2", plus: "Sin límite" },
   { funcion: "Hogares por cuenta", gratis: "1", plus: "Sin límite" },
   { funcion: "Listas de la compra", gratis: "1", plus: "Sin límite" },
@@ -49,11 +51,14 @@ export const comparativa: { funcion: string; gratis: string; plus: string }[] = 
   { funcion: "Reparto automático y justo de tareas", gratis: "—", plus: "✓" },
   { funcion: "Recompensas canjeables con puntos", gratis: "—", plus: "✓" },
   { funcion: "Escanear tickets", gratis: "—", plus: "✓" },
-  { funcion: "Gastos que se repiten cada mes", gratis: "—", plus: "✓" },
+  { funcion: "Gastos que se repiten cada mes, del hogar y personales", gratis: "—", plus: "✓" },
+  { funcion: "Categorías personalizadas", gratis: "—", plus: "✓" },
+  { funcion: "Franja de luz más barata en las tareas", gratis: "—", plus: "✓" },
+  { funcion: "Repostaje apuntado de un toque", gratis: "—", plus: "✓" },
   { funcion: "Metas de ahorro del hogar", gratis: "—", plus: "✓" },
   { funcion: "Informes mensuales y anuales en PDF y CSV", gratis: "—", plus: "✓" },
-  { funcion: "Estadísticas avanzadas y resumen del mes", gratis: "—", plus: "✓" },
-  { funcion: "Colores de acento", gratis: "—", plus: "✓" },
+  { funcion: "Estadísticas avanzadas y resumen completo de cada mes", gratis: "—", plus: "✓" },
+  { funcion: "Personalización de colores", gratis: "—", plus: "✓" },
 ];
 
 export const planes = [
@@ -78,7 +83,7 @@ export const faqs = [
   },
   {
     q: "Me he equivocado al marcar una tarea, ¿qué hago?",
-    a: "Ve al Historial: toca el registro para editarlo o deslízalo a la izquierda para borrarlo.",
+    a: "Justo después de marcarla tienes unos segundos para pulsar «Deshacer». Más tarde, ve al Historial: toca el registro para editarlo o deslízalo a la izquierda para borrarlo.",
   },
   {
     q: "¿Cómo mantengo la racha?",
@@ -103,6 +108,14 @@ export const faqs = [
   {
     q: "¿Puedo pasar mi calendario de Google o del iPhone a HogarGo?",
     a: "Sí. En el Calendario, con el botón de arriba, importa un archivo .ics de Google Calendar, Outlook o el iPhone. También puedes exportar tus eventos a .ics o añadir uno al calendario del móvil.",
+  },
+  {
+    q: "¿Cuándo es más barato poner la lavadora?",
+    a: "En Economía → Utilidades → Precio de la luz ves el precio de cada hora y la franja más barata que queda. Con HogarPlus, las tareas de lavadora, lavavajillas, secadora, plancha u horno te la muestran al marcarlas.",
+  },
+  {
+    q: "¿Mis ahorros los ve el resto del hogar?",
+    a: "No. En la pestaña Personal, tu cuenta, tu ingreso, el balance y tus ahorros van tras el candado: solo los ves tú, y se muestran al tocar el ojo.",
   },
   {
     q: "Si pago HogarPlus, ¿los demás del hogar también lo tienen?",

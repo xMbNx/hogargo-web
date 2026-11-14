@@ -17,7 +17,10 @@ const manualTemas = [
   { id: "gastos", icono: "💶", nombre: "Gastos compartidos" },
   { id: "economia-avanzada", icono: "🧾", nombre: "Economía en automático" },
   { id: "finanzas", icono: "💼", nombre: "Finanzas personales" },
+  { id: "utilidades", icono: "⚡", nombre: "Utilidades del hogar" },
   { id: "compra", icono: "🛒", nombre: "Lista de la compra" },
+  { id: "calendario", icono: "📆", nombre: "Calendario del hogar" },
+  { id: "familia", icono: "🧸", nombre: "Modo familia" },
   { id: "widget", icono: "📲", nombre: "Widget y avisos" },
   { id: "configuracion", icono: "⚙️", nombre: "Configuración" },
   { id: "hogarplus", icono: "⭐", nombre: "HogarPlus" },
@@ -241,7 +244,7 @@ const faqJsonLd = JSON.stringify({
               <ol class="feat__list">
                 <li><strong>Crea la tarea</strong> con categoría y puntos: cuanto más pesada, más puntos.</li>
                 <li><strong>Asígnala</strong> a una o varias personas, o prográmala.</li>
-                <li><strong>Márcala como hecha</strong> en un toque.</li>
+                <li><strong>Márcala como hecha</strong> en un toque, con unos segundos para deshacer si te equivocas.</li>
                 <li><strong>Suma puntos</strong> al ranking semanal y mensual del hogar.</li>
               </ol>
               <ul class="cats" aria-label="Categorías de tareas">
@@ -292,7 +295,8 @@ const faqJsonLd = JSON.stringify({
               <h3>Cuándo, quién y qué, en tres toques</h3>
               <p>Elige los días, las personas y las tareas. Repite la planificación cada semana, en días sueltos, el mes entero o, con HogarPlus, el año completo.</p>
               <ul class="feat__checks">
-                <li><strong>Reparto automático</strong> con HogarPlus: cada tarea va a quien menos puntos lleva.</li>
+                <li><strong>Reparto automático</strong> con HogarPlus: cada tarea va a quien menos puntos lleva, contando lo que ya tiene pendiente.</li>
+                <li>Una píldora te dice cuántas asignaciones salen, y el botón central guarda el plan.</li>
                 <li>Calendario de asignaciones de cada persona.</li>
                 <li>Historial por día y persona, con filtros por usuario, tipo o mes (30 días en el plan gratuito).</li>
                 <li>Toca un registro para editarlo o deslízalo para borrarlo.</li>
@@ -442,6 +446,7 @@ const faqJsonLd = JSON.stringify({
                 <li><strong>Escanear ticket:</strong> una foto rellena el importe, el comercio y la fecha.</li>
                 <li><strong>Gastos recurrentes:</strong> alquiler, luz o internet se apuntan solos cada mes.</li>
                 <li><strong>Metas de ahorro del hogar:</strong> ahorrad juntos y ved cuánto falta.</li>
+                <li><strong>Categorías propias</strong> del hogar o personales, con su emoji y su color.</li>
                 <li><strong>Informes</strong> del mes o del año en PDF con gráficos, o en CSV con todos los datos.</li>
               </ul>
               <a class="feat__more" href="/manual#economia-avanzada">Ver en el manual →</a>
@@ -451,7 +456,7 @@ const faqJsonLd = JSON.stringify({
           <!-- Finanzas personales -->
           <article class="feat reveal" style="--c:#1d9e75;--cc:#e0f3ec">
             <div class="feat__media">
-              <svg viewBox="0 0 400 330" role="img" aria-label="Balance del mes: Mi cuenta 1.000 euros más ingreso estimado 1.800 menos gastado 1.250 menos saldo del hogar 102,83 igual a 1.447,17 euros. Presupuestos: comida 45 por ciento, ocio 80 por ciento, ropa 112 por ciento">
+              <svg viewBox="0 0 400 332" role="img" aria-label="Balance del mes: Mi cuenta 1.000 euros más ingreso estimado 1.800 menos gastado 1.250 menos saldo del hogar 102,83 igual a 1.447,17 euros. Presupuestos: comida 180 de 400 euros, ocio 96 de 120 y ropa 67 de 60, en rojo">
                 <g font-family="Inter, system-ui, sans-serif">
                   <rect x="0" y="0" width="400" height="196" rx="16" fill="#f5faff" stroke="#d3e3f5" />
                   <g font-size="13" fill="#07172f">
@@ -469,23 +474,16 @@ const faqJsonLd = JSON.stringify({
                   <line x1="20" y1="142" x2="380" y2="142" stroke="#07172f" stroke-width="1.5" />
                   <text x="20" y="176" font-size="15" font-weight="800" fill="#07172f">Balance del mes</text>
                   <text x="380" y="177" font-size="20" font-weight="800" fill="#1d9e75" text-anchor="end">1.447,17 €</text>
-                  <g fill="none" stroke-width="10" stroke-linecap="round">
-                    <circle cx="67" cy="256" r="34" stroke="#e0f3ec" />
-                    <circle cx="67" cy="256" r="34" stroke="#1d9e75" stroke-dasharray="96 214" transform="rotate(-90 67 256)" />
-                    <circle cx="200" cy="256" r="34" stroke="#f6ecdc" />
-                    <circle cx="200" cy="256" r="34" stroke="#ba7517" stroke-dasharray="171 214" transform="rotate(-90 200 256)" />
-                    <circle cx="333" cy="256" r="34" stroke="#c0392b" />
+                  <rect x="0" y="210" width="400" height="120" rx="16" fill="#fff" stroke="#d3e3f5" />
+                  <g font-size="12" fill="#07172f" font-weight="700">
+                    <text x="18" y="238">🛒 Comida</text><text x="18" y="274">🎬 Ocio</text><text x="18" y="310">👕 Ropa</text>
                   </g>
-                  <g text-anchor="middle" font-weight="800" font-size="14">
-                    <text x="67" y="261" fill="#07172f">45%</text>
-                    <text x="200" y="261" fill="#07172f">80%</text>
-                    <text x="333" y="261" fill="#c0392b">112%</text>
+                  <g font-size="11" fill="#38506d" text-anchor="end">
+                    <text x="382" y="238">180 de 400 €</text><text x="382" y="274">96 de 120 €</text><text x="382" y="310" fill="#c0392b" font-weight="700">67 de 60 € · ¡te pasas!</text>
                   </g>
-                  <g text-anchor="middle" font-size="11">
-                    <text x="67" y="314" fill="#38506d">Comida</text>
-                    <text x="200" y="314" fill="#38506d">Ocio</text>
-                    <text x="333" y="314" fill="#c0392b" font-weight="700">Ropa · ¡te pasas!</text>
-                  </g>
+                  <rect x="18" y="246" width="364" height="8" rx="4" fill="#e0f3ec" /><rect x="18" y="246" width="164" height="8" rx="4" fill="#1d9e75" />
+                  <rect x="18" y="282" width="364" height="8" rx="4" fill="#f6ecdc" /><rect x="18" y="282" width="291" height="8" rx="4" fill="#ba7517" />
+                  <rect x="18" y="318" width="364" height="8" rx="4" fill="#c0392b" />
                 </g>
               </svg>
             </div>
@@ -494,16 +492,65 @@ const faqJsonLd = JSON.stringify({
               <h3>Tu dinero, mes a mes</h3>
               <p><strong>Balance del mes = Mi cuenta + Ingreso est. − Gastado ± lo que te deben o debes en el hogar.</strong></p>
               <ul class="feat__checks">
-                <li><strong>Mi cuenta</strong> pasa sola de un mes al siguiente; corrígela con el lápiz si no cuadra.</li>
-                <li><strong>Ingreso estimado</strong> se repite cada mes hasta que lo cambies.</li>
-                <li><strong>Presupuestos por categoría:</strong> el anillo se pone en rojo si te pasas.</li>
+                <li><strong>Lo gastado, siempre a la vista.</strong> Tu cuenta, tu ingreso, el balance y tus ahorros van tras el candado: solo los ves tú y se muestran con el ojo.</li>
+                <li><strong>Mis ahorros:</strong> tus cuentas de ahorro y lo que aportas a las metas del hogar.</li>
+                <li><strong>Presupuestos por categoría</strong> con barras que se ponen en rojo si te pasas.</li>
+                <li><strong>Gastos fijos personales</strong> que se apuntan solos cada mes, con HogarPlus.</li>
               </ul>
               <a class="feat__more" href="/manual#finanzas">Ver en el manual →</a>
             </div>
           </article>
 
+          <!-- Utilidades -->
+          <article class="feat feat--rev reveal" style="--c:#0f8a8a;--cc:#dff3f2">
+            <div class="feat__media">
+              <svg viewBox="0 0 400 320" role="img" aria-label="Ejemplo de Utilidades: precio de la luz por horas con la franja más barata de 14 a 16 h, la gasolinera más barata a 1,46 euros el litro y la compañía de la luz con 62 euros al mes">
+                <g font-family="Inter, system-ui, sans-serif">
+                  <rect x="0" y="0" width="400" height="166" rx="16" fill="#fff" stroke="#bfe3e1" />
+                  <text x="16" y="30" font-size="14" font-weight="800" fill="#07172f">⚡ Precio de la luz</text>
+                  <rect x="262" y="14" width="124" height="24" rx="12" fill="#e0f3ec" />
+                  <text x="324" y="30" font-size="11" font-weight="700" fill="#0b8f6a" text-anchor="middle">Ahora: barata</text>
+                  <g fill="#c9d3e3">
+                    <rect x="20" y="92" width="11" height="38" rx="3" /><rect x="35" y="98" width="11" height="32" rx="3" /><rect x="50" y="104" width="11" height="26" rx="3" /><rect x="65" y="106" width="11" height="24" rx="3" />
+                    <rect x="80" y="100" width="11" height="30" rx="3" /><rect x="95" y="86" width="11" height="44" rx="3" /><rect x="110" y="70" width="11" height="60" rx="3" /><rect x="125" y="62" width="11" height="68" rx="3" />
+                    <rect x="140" y="72" width="11" height="58" rx="3" /><rect x="155" y="88" width="11" height="42" rx="3" /><rect x="170" y="98" width="11" height="32" rx="3" /><rect x="185" y="104" width="11" height="26" rx="3" />
+                    <rect x="230" y="102" width="11" height="28" rx="3" /><rect x="245" y="90" width="11" height="40" rx="3" /><rect x="260" y="76" width="11" height="54" rx="3" />
+                    <rect x="275" y="60" width="11" height="70" rx="3" /><rect x="290" y="52" width="11" height="78" rx="3" /><rect x="305" y="50" width="11" height="80" rx="3" /><rect x="320" y="58" width="11" height="72" rx="3" />
+                    <rect x="335" y="72" width="11" height="58" rx="3" /><rect x="350" y="84" width="11" height="46" rx="3" /><rect x="365" y="94" width="11" height="36" rx="3" />
+                  </g>
+                  <rect x="198" y="52" width="30" height="90" rx="6" fill="#e0f3ec" />
+                  <rect x="200" y="112" width="11" height="18" rx="3" fill="#1d9e75" /><rect x="215" y="110" width="11" height="20" rx="3" fill="#1d9e75" />
+                  <g font-size="10" fill="#38506d"><text x="20" y="146">0 h</text><text x="204" y="146">14 h</text><text x="364" y="146">23 h</text></g>
+                  <text x="16" y="50" font-size="11.5" font-weight="700" fill="#0b8f6a">Más barata, de 14 a 16 h</text>
+                  <rect x="0" y="178" width="400" height="64" rx="16" fill="#fff" stroke="#bfe3e1" />
+                  <text x="16" y="206" font-size="13.5" font-weight="800" fill="#07172f">⛽ Gasolinera más barata</text>
+                  <text x="16" y="226" font-size="11" fill="#38506d">Gasóleo A · a 1,2 km · abierta</text>
+                  <text x="384" y="214" font-size="17" font-weight="800" fill="#0b8f6a" text-anchor="end">1,46 €/l</text>
+                  <rect x="0" y="254" width="400" height="64" rx="16" fill="#fff" stroke="#bfe3e1" />
+                  <text x="16" y="282" font-size="13.5" font-weight="800" fill="#07172f">💡 Luz y gas · contrato a mano</text>
+                  <text x="16" y="302" font-size="11" fill="#38506d">Teléfono de averías · último recibo</text>
+                  <text x="384" y="282" font-size="15" font-weight="800" fill="#07172f" text-anchor="end">62 €</text>
+                  <text x="384" y="300" font-size="10.5" fill="#38506d" text-anchor="end">al mes</text>
+                </g>
+              </svg>
+            </div>
+            <div class="feat__text">
+              <span class="feat__tag">Utilidades del hogar</span>
+              <h3>Lo práctico de la casa, en Economía</h3>
+              <ul class="feat__checks">
+                <li><strong>Precio de la luz</strong> por horas, la franja más barata y los precios de mañana. También en una tarjeta del Inicio.</li>
+                <li><strong>Gasolineras</strong> con los precios oficiales de hoy, cerca de ti o por provincia. Apunta el repostaje de un toque con HogarPlus.</li>
+                <li><strong>Mis compañías:</strong> luz, agua, fibra o seguros con su contrato, su teléfono y lo que pagáis al mes (3 gratis, sin límite con HogarPlus).</li>
+                <li><strong>Tus tiendas:</strong> dónde gastáis y cuánto sale cada compra, según vuestros gastos.</li>
+                <li><strong>Servicios cerca:</strong> farmacias, cajeros o supermercados en tu app de mapas.</li>
+              </ul>
+              <p class="feat__note">La luz y las gasolineras usan datos públicos oficiales y solo aparecen en los países donde están disponibles.</p>
+              <a class="feat__more" href="/manual#utilidades">Ver en el manual →</a>
+            </div>
+          </article>
+
           <!-- Lista de la compra -->
-          <article class="feat feat--rev reveal" style="--c:#d85a30;--cc:#fbe9e1">
+          <article class="feat reveal" style="--c:#d85a30;--cc:#fbe9e1">
             <div class="feat__media">
               <svg viewBox="0 0 400 290" role="img" aria-label="Lista de la compra compartida: productos agrupados por categoría y los que ya están en el carro, sincronizada entre Ana y Juan">
                 <g font-family="Inter, system-ui, sans-serif">
@@ -552,9 +599,9 @@ const faqJsonLd = JSON.stringify({
           </article>
 
           <!-- Calendario -->
-          <article class="feat reveal" style="--c:#2f62b8;--cc:#e3ecfb">
+          <article class="feat feat--rev reveal" style="--c:#2f62b8;--cc:#e3ecfb">
             <div class="feat__media">
-              <img class="feat__captura" style="margin-top:0;max-width:330px" src="/tutoriales/calendario1.webp" alt="Calendario del hogar de noviembre con el recibo del alquiler y el cumpleaños de Laura el día 7" width="720" height="843" loading="lazy" decoding="async" />
+              <img class="feat__captura" style="margin-top:0;max-width:330px" src="/tutoriales/calendario1.webp" alt="Calendario del hogar de noviembre en vista Mes, con filtros Todo, Lo mío, Hogar, Tareas y Recibos y la tarea de hoy" width="720" height="877" loading="lazy" decoding="async" />
             </div>
             <div class="feat__text">
               <span class="feat__tag">Calendario del hogar</span>
@@ -566,12 +613,12 @@ const faqJsonLd = JSON.stringify({
                 <li><strong>Importa y exporta .ics</strong> desde Google Calendar, Outlook o el iPhone.</li>
                 <li><strong>Widgets</strong> de hoy, día, semana o mes en la pantalla de inicio.</li>
               </ul>
-              <a class="feat__more" href="#tutoriales">Ver el tutorial →</a>
+              <a class="feat__more" href="/manual#calendario">Ver en el manual →</a>
             </div>
           </article>
 
           <!-- Modo familia -->
-          <article class="feat feat--rev reveal" style="--c:#c2477a;--cc:#fbe6ef">
+          <article class="feat reveal" style="--c:#c2477a;--cc:#fbe6ef">
             <div class="feat__media">
               <svg viewBox="0 0 400 290" role="img" aria-label="Ejemplo del modo infantil: tareas de hoy de Lucía, una por revisar, y su meta Ir al parque con 40 de 60 puntos">
                 <g font-family="Inter, system-ui, sans-serif">
@@ -610,12 +657,12 @@ const faqJsonLd = JSON.stringify({
                 <li><strong>Los adultos aprueban</strong> lo que marcan y reciben sus mensajes. Para salir hace falta un PIN.</li>
                 <li><strong>Uso responsable de pantallas,</strong> con consejos basados en la OMS y la Asociación Española de Pediatría.</li>
               </ul>
-              <a class="feat__more" href="#faq">Preguntas frecuentes →</a>
+              <a class="feat__more" href="/manual#familia">Ver en el manual →</a>
             </div>
           </article>
 
           <!-- Widget y avisos -->
-          <article class="feat reveal" style="--c:#3a557f;--cc:#e8edf6">
+          <article class="feat feat--rev reveal" style="--c:#3a557f;--cc:#e8edf6">
             <div class="feat__media">
               <svg viewBox="0 0 300 250" role="img" aria-label="Widget Resumen del hogar con tareas de hoy, lista de la compra y tu saldo">
                 <g font-family="Inter, system-ui, sans-serif">
