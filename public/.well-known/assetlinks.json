@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mbn.hogargo",
+      "sha256_cert_fingerprints": [
+        "77:91:23:EA:F1:B0:B2:92:97:10:9A:13:B1:A5:9C:D6:FE:6E:5B:48:B4:5F:D6:BA:D8:F4:5C:9B:9D:2D:7D:B6"
+      ]
+    }
+  }
+]
