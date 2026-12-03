@@ -297,7 +297,8 @@ const faqJsonLd = JSON.stringify({
               <ul class="feat__checks">
                 <li><strong>Reparto automático</strong> con HogarPlus: cada tarea va a quien menos puntos lleva, contando lo que ya tiene pendiente.</li>
                 <li>Una píldora te dice cuántas asignaciones salen, y el botón central guarda el plan.</li>
-                <li>Calendario de asignaciones de cada persona.</li>
+                <li><strong>Rayo</strong> en las tareas que gastan mucha luz (lavadora, horno…): con HogarPlus te muestran la franja más barata.</li>
+                <li>Calendario de asignaciones de cada persona, con las atrasadas marcadas.</li>
                 <li>Historial por día y persona, con filtros por usuario, tipo o mes (30 días en el plan gratuito).</li>
                 <li>Toca un registro para editarlo o deslízalo para borrarlo.</li>
               </ul>
@@ -443,7 +444,7 @@ const faqJsonLd = JSON.stringify({
               <span class="feat__tag">⭐ Economía en automático · HogarPlus</span>
               <h3>Menos teclear, más control</h3>
               <ul class="feat__checks">
-                <li><strong>Escanear ticket:</strong> una foto rellena el importe, el comercio y la fecha.</li>
+                <li><strong>Escanear ticket:</strong> el escáner de documentos recorta y endereza la foto, y rellena el importe, el comercio y la fecha.</li>
                 <li><strong>Gastos recurrentes:</strong> alquiler, luz o internet se apuntan solos cada mes.</li>
                 <li><strong>Metas de ahorro del hogar:</strong> ahorrad juntos y ved cuánto falta.</li>
                 <li><strong>Categorías propias</strong> del hogar o personales, con su emoji y su color.</li>
@@ -456,24 +457,29 @@ const faqJsonLd = JSON.stringify({
           <!-- Finanzas personales -->
           <article class="feat reveal" style="--c:#1d9e75;--cc:#e0f3ec">
             <div class="feat__media">
-              <svg viewBox="0 0 400 332" role="img" aria-label="Balance del mes: Mi cuenta 1.000 euros más ingreso estimado 1.800 menos gastado 1.250 menos saldo del hogar 102,83 igual a 1.447,17 euros. Presupuestos: comida 180 de 400 euros, ocio 96 de 120 y ropa 67 de 60, en rojo">
+              <svg viewBox="0 0 400 332" role="img" aria-label="Finanzas personales: Mi cuenta hoy 1.000 euros más ingreso sin confirmar 1.800 menos saldo del hogar 102,83 da un previsto a fin de mes de 2.697,17 euros. Barra del mes: gastado 1.250 euros, el 69 %, y ahorrado 150 en verde. Presupuestos: comida 180 de 400 euros, ocio 96 de 120 y ropa 67 de 60, en rojo">
                 <g font-family="Inter, system-ui, sans-serif">
                   <rect x="0" y="0" width="400" height="196" rx="16" fill="#f5faff" stroke="#d3e3f5" />
                   <g font-size="13" fill="#07172f">
-                    <text x="20" y="34">🏦  Mi cuenta</text>
-                    <text x="20" y="64">💼  + Ingreso estimado</text>
-                    <text x="20" y="94">🧾  − Gastado</text>
-                    <text x="20" y="124">🏠  ± Saldo del hogar</text>
+                    <text x="20" y="32">🏦  Mi cuenta hoy</text>
+                    <text x="20" y="58">💼  + Ingreso sin confirmar</text>
+                    <text x="20" y="84">🏠  ± Saldo del hogar</text>
                   </g>
                   <g font-size="13" font-weight="700" text-anchor="end">
-                    <text x="380" y="34" fill="#07172f">1.000,00 €</text>
-                    <text x="380" y="64" fill="#1d9e75">+1.800,00 €</text>
-                    <text x="380" y="94" fill="#c0392b">−1.250,00 €</text>
-                    <text x="380" y="124" fill="#c0392b">−102,83 €</text>
+                    <text x="380" y="32" fill="#07172f">1.000,00 €</text>
+                    <text x="380" y="58" fill="#1d9e75">+1.800,00 €</text>
+                    <text x="380" y="84" fill="#c0392b">−102,83 €</text>
                   </g>
-                  <line x1="20" y1="142" x2="380" y2="142" stroke="#07172f" stroke-width="1.5" />
-                  <text x="20" y="176" font-size="15" font-weight="800" fill="#07172f">Balance del mes</text>
-                  <text x="380" y="177" font-size="20" font-weight="800" fill="#1d9e75" text-anchor="end">1.447,17 €</text>
+                  <line x1="20" y1="98" x2="380" y2="98" stroke="#07172f" stroke-width="1.5" />
+                  <text x="20" y="124" font-size="15" font-weight="800" fill="#07172f">Previsto a fin de mes</text>
+                  <text x="380" y="125" font-size="20" font-weight="800" fill="#1d9e75" text-anchor="end">2.697,17 €</text>
+                  <rect x="20" y="142" width="360" height="12" rx="6" fill="#e6eef8" />
+                  <rect x="20" y="142" width="248" height="12" rx="6" fill="#2f62b8" />
+                  <rect x="262" y="142" width="30" height="12" fill="#1d9e75" />
+                  <g font-size="11" font-weight="700">
+                    <text x="20" y="178" fill="#2f62b8">Gastado 1.250 € · 69 %</text>
+                    <text x="380" y="178" fill="#1d9e75" text-anchor="end">Ahorrado 150 €</text>
+                  </g>
                   <rect x="0" y="210" width="400" height="120" rx="16" fill="#fff" stroke="#d3e3f5" />
                   <g font-size="12" fill="#07172f" font-weight="700">
                     <text x="18" y="238">🛒 Comida</text><text x="18" y="274">🎬 Ocio</text><text x="18" y="310">👕 Ropa</text>
@@ -490,10 +496,11 @@ const faqJsonLd = JSON.stringify({
             <div class="feat__text">
               <span class="feat__tag">Finanzas personales</span>
               <h3>Tu dinero, mes a mes</h3>
-              <p><strong>Balance del mes = Mi cuenta + Ingreso est. − Gastado ± lo que te deben o debes en el hogar.</strong></p>
+              <p><strong>Previsto a fin de mes = Mi cuenta + ingreso sin confirmar ± lo que te deben o debes en el hogar.</strong></p>
               <ul class="feat__checks">
-                <li><strong>Lo gastado, siempre a la vista.</strong> Tu cuenta, tu ingreso, el balance y tus ahorros van tras el candado: solo los ves tú y se muestran con el ojo.</li>
-                <li><strong>Mis ahorros:</strong> tus cuentas de ahorro y lo que aportas a las metas del hogar.</li>
+                <li><strong>Mi cuenta y lo previsto a fin de mes,</strong> siempre a la vista junto a lo gastado. Con el ojo ocultas o muestras los importes: solo los ves tú.</li>
+                <li><strong>Confirma tu ingreso</strong> cuando lo cobres: si el importe cambia, lo corriges y entra en Mi cuenta.</li>
+                <li><strong>Ahorrar y Retirar</strong> de un toque. Lo ahorrado se ve en verde y no cuenta como gasto.</li>
                 <li><strong>Presupuestos por categoría</strong> con barras que se ponen en rojo si te pasas.</li>
                 <li><strong>Gastos fijos personales</strong> que se apuntan solos cada mes, con HogarPlus.</li>
               </ul>
@@ -540,11 +547,11 @@ const faqJsonLd = JSON.stringify({
               <ul class="feat__checks">
                 <li><strong>Precio de la luz</strong> por horas, la franja más barata y los precios de mañana. También en una tarjeta del Inicio.</li>
                 <li><strong>Gasolineras</strong> con los precios oficiales de hoy, cerca de ti o por provincia. Apunta el repostaje de un toque con HogarPlus.</li>
-                <li><strong>Mis compañías:</strong> luz, agua, fibra o seguros con su contrato, su teléfono y lo que pagáis al mes (3 gratis, sin límite con HogarPlus).</li>
-                <li><strong>Tus tiendas:</strong> dónde gastáis y cuánto sale cada compra, según vuestros gastos.</li>
+                <li><strong>Mis compañías:</strong> luz, agua, fibra o seguros con su contrato y su teléfono. Apunta el recibo con el importe del último y, con HogarPlus, mira su evolución en 12 meses (3 compañías gratis, sin límite con HogarPlus).</li>
+                <li><strong>Tus tiendas:</strong> la ficha de cada una con la compra media, cada cuánto vais, quién compra y cómo llegar. Estadísticas completas con HogarPlus.</li>
                 <li><strong>Servicios cerca:</strong> farmacias, cajeros o supermercados en tu app de mapas.</li>
               </ul>
-              <p class="feat__note">La luz y las gasolineras usan datos públicos oficiales y solo aparecen en los países donde están disponibles.</p>
+              <p class="feat__note">La luz y las gasolineras usan datos públicos oficiales. Donde no hay datos se ven atenuadas, con «No disponible en tu zona».</p>
               <a class="feat__more" href="/manual#utilidades">Ver en el manual →</a>
             </div>
           </article>
@@ -552,13 +559,18 @@ const faqJsonLd = JSON.stringify({
           <!-- Lista de la compra -->
           <article class="feat reveal" style="--c:#d85a30;--cc:#fbe9e1">
             <div class="feat__media">
-              <svg viewBox="0 0 400 290" role="img" aria-label="Lista de la compra compartida: productos agrupados por categoría y los que ya están en el carro, sincronizada entre Ana y Juan">
+              <svg viewBox="0 0 400 330" role="img" aria-label="Compra con pestañas Listas, Menú y Despensa: lista compartida con productos por categoría y los que ya están en el carro, sincronizada entre Ana y Juan">
                 <g font-family="Inter, system-ui, sans-serif">
                   <g stroke="#d85a30" stroke-width="2" stroke-dasharray="4 4" fill="none" opacity=".6">
                     <path d="M46 112 H70" /><path d="M330 196 H354" />
                   </g>
                   <circle cx="26" cy="112" r="22" fill="#fbe9e1" /><text x="26" y="120" font-size="22" text-anchor="middle">👩</text>
                   <circle cx="374" cy="196" r="22" fill="#fbe9e1" /><text x="374" y="204" font-size="22" text-anchor="middle">👨</text>
+                  <g font-size="12" font-weight="800" text-anchor="middle">
+                    <rect x="70" y="290" width="84" height="32" rx="16" fill="#d85a30" /><text x="112" y="311" fill="#fff">Listas</text>
+                    <rect x="158" y="290" width="84" height="32" rx="16" fill="#fbe9e1" /><text x="200" y="311" fill="#b2471f">🍝 Menú</text>
+                    <rect x="246" y="290" width="84" height="32" rx="16" fill="#fbe9e1" /><text x="288" y="311" fill="#b2471f">🥫 Despensa</text>
+                  </g>
                   <rect x="70" y="4" width="260" height="280" rx="18" fill="#fff" stroke="#f3cdbd" stroke-width="2" />
                   <text x="90" y="36" font-size="15" font-weight="800" fill="#07172f">🛒 Súper</text>
                   <text x="310" y="36" font-size="11" font-weight="700" fill="#d85a30" text-anchor="end">2 de 5</text>
@@ -594,6 +606,10 @@ const faqJsonLd = JSON.stringify({
                 <li><strong>Marca</strong> cada producto según lo metes en el carro.</li>
                 <li><strong>Todos al día:</strong> los demás ven al momento lo que falta.</li>
               </ol>
+              <ul class="feat__checks">
+                <li><strong>Menú de la semana:</strong> elige recetas para cada comida y pasa los ingredientes a la lista sin repetir lo ya enviado. Con HogarPlus, tus propias recetas y las próximas semanas.</li>
+                <li><strong>Despensa:</strong> al vaciar el carro guardas lo comprado con su caducidad estimada. Con HogarPlus, la lee de una foto del envase y te avisa antes de que caduque.</li>
+              </ul>
               <a class="feat__more" href="/manual#compra">Ver en el manual →</a>
             </div>
           </article>
@@ -607,11 +623,11 @@ const faqJsonLd = JSON.stringify({
               <span class="feat__tag">Calendario del hogar</span>
               <h3>Todo lo de casa, en un calendario</h3>
               <ul class="feat__checks">
-                <li><strong>Eventos tuyos o del hogar:</strong> médico, excursiones, reuniones… con hora, repetición y aviso.</li>
+                <li><strong>Eventos tuyos o del hogar:</strong> médico, excursiones, reuniones… con hora, repetición y aviso. Con HogarPlus, crea tus propias categorías.</li>
                 <li><strong>Tareas planificadas, recibos</strong> de los gastos fijos y <strong>cumpleaños</strong> de todos, sin apuntarlos dos veces.</li>
                 <li><strong>Vista de mes, semana o agenda</strong>, con filtros para ver solo lo tuyo o lo del hogar.</li>
                 <li><strong>Importa y exporta .ics</strong> desde Google Calendar, Outlook o el iPhone.</li>
-                <li><strong>Widgets</strong> de hoy, día, semana o mes en la pantalla de inicio.</li>
+                <li><strong>Widgets</strong> de hoy, día, semana, 2 semanas o mes en la pantalla de inicio.</li>
               </ul>
               <a class="feat__more" href="/manual#calendario">Ver en el manual →</a>
             </div>
@@ -684,7 +700,7 @@ const faqJsonLd = JSON.stringify({
               <span class="feat__tag">Widget y avisos</span>
               <h3>Tu día, sin abrir la app</h3>
               <ul class="feat__checks">
-                <li><strong>Widget</strong> con tus tareas de hoy, la compra y tu saldo, y <strong>widgets del calendario</strong> de hoy, día, semana o mes.</li>
+                <li><strong>Widget</strong> con tus tareas de hoy, la compra y tu saldo, y <strong>widgets del calendario</strong> de hoy, día, semana, 2 semanas o mes, con el color y el modo de la app.</li>
                 <li><strong>Recordatorio diario</strong> a la hora que elijas.</li>
                 <li><strong>Pendientes en el icono</strong> de la app, sin sonido.</li>
                 <li>Avisos del <strong>reto del hogar</strong>, de la actividad de casa y de tu <strong>resumen del mes</strong>.</li>
@@ -751,6 +767,9 @@ const faqJsonLd = JSON.stringify({
                         <span class="step__num">Paso {j + 1} de {t.pasos.length}</span>
                         <h4>{p.titulo}</h4>
                         <p>{p.descripcion}</p>
+                        {p.plus && (
+                          <p class="step__plus"><b>⭐ HogarPlus</b>{p.plus}</p>
+                        )}
                       </div>
                     </article>
                   ))}
@@ -791,7 +810,7 @@ const faqJsonLd = JSON.stringify({
         <div class="section__head reveal">
           <span class="chip chip--plus">⭐ HogarPlus</span>
           <h2>Una suscripción para toda la casa</h2>
-          <p>Si un miembro se hace Plus, lo disfrutan todos los del hogar. Y el plan gratuito ya incluye lo esencial.</p>
+          <p>Si un miembro se hace Plus, lo disfrutan todos los del hogar, y la compra queda en su cuenta. Y el plan gratuito ya incluye lo esencial.</p>
         </div>
 
         <div class="plus reveal">
@@ -1508,6 +1527,24 @@ const faqJsonLd = JSON.stringify({
     color: var(--muted);
     font-size: clamp(16px, 1.6vw, 19px);
     line-height: 1.6;
+  }
+  .step .step__plus {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 16px;
+    background: #f8f1e6;
+    border: 1px solid #ead9bd;
+    color: #6f5434;
+    font-size: clamp(15px, 1.4vw, 17px);
+    line-height: 1.5;
+  }
+  .step__plus b {
+    display: block;
+    margin-bottom: 2px;
+    color: #8a6a43;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
   }
 
   .controls {

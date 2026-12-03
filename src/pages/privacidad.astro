@@ -1,6 +1,6 @@
 ---
 const email = "hogargoapp@gmail.com";
-const actualizacion = "14 de noviembre de 2026";
+const actualizacion = "3 de diciembre de 2026";
 const title = "Política de privacidad | HogarGo";
 const description =
   "Qué datos trata HogarGo, para qué los usa, con quién los comparte y cómo puedes ejercer tus derechos o eliminar tus datos.";
@@ -77,7 +77,10 @@ const description =
       <ul>
         <li>Hogares, miembros y personas añadidas (también las que no tienen cuenta).</li>
         <li>Tareas, asignaciones, registros, puntuaciones y planificación.</li>
-        <li>Listas de la compra y productos.</li>
+        <li>
+          Listas de la compra y productos, recetas y menú de la semana, y los productos de la despensa
+          con su fecha de caducidad.
+        </li>
         <li>
           Movimientos de economía compartida (gastos, pagos, saldos) y, si usas esa función,
           finanzas personales: cuenta, ingresos, movimientos, presupuestos, cuentas de ahorro,
@@ -85,7 +88,7 @@ const description =
         </li>
         <li>
           Compañías del hogar que añadas en Utilidades (nombre, tipo, nº de contrato, teléfono, web y
-          notas).
+          notas) y las tiendas propias, favoritas o unidas que guardes en «Tus tiendas».
         </li>
         <li>
           Eventos del calendario (título, fecha, hora, repetición, aviso y nota) y, si los indicas,
@@ -117,13 +120,19 @@ const description =
           <em>identificador de publicidad</em> porque la biblioteca de Google puede usarlo para
           estas mediciones. <strong>HogarGo no muestra publicidad</strong> ni vende tus datos.
         </li>
+        <li>
+          <strong>Informes de errores</strong> a través de Firebase Crashlytics (solo en la versión de
+          la tienda): cuando la app se cierra o falla algo, se envía el error técnico con el modelo
+          del dispositivo, la versión de Android y de la app, y un identificador de instalación. No
+          incluye el contenido de tu hogar.
+        </li>
       </ul>
 
       <h3>Compras</h3>
       <p>
         Si adquieres <strong>HogarPlus</strong>, el pago lo gestiona Google Play. Nosotros no
-        recibimos tus datos de pago. Solo guardamos y verificamos con Google el token de compra para
-        activar o restaurar HogarPlus en tu hogar.
+        recibimos tus datos de pago. Solo guardamos y verificamos con Google el token de compra, en tu
+        cuenta de usuario y en los hogares que has creado, para activar o restaurar HogarPlus.
       </p>
 
       <h3>Ubicación aproximada</h3>
@@ -136,6 +145,16 @@ const description =
         búsqueda la hace tu app de mapas.
       </p>
 
+      <h3>Fotos de tickets y etiquetas, y dictado</h3>
+      <p>
+        Al escanear un ticket o leer la caducidad de un producto, la foto la hace el escáner de
+        documentos de Google o la cámara de tu móvil, y el texto se reconoce <strong>en el propio
+        dispositivo</strong> (Google ML Kit). La foto <strong>no se sube</strong> a nuestros servidores:
+        solo se guardan los datos que tú confirmas (importe, comercio, fecha o caducidad). Al dictar
+        la lista de la compra se usa el reconocimiento de voz de tu móvil, que devuelve el texto a la
+        app.
+      </p>
+
       <h3>Datos públicos que descarga la app</h3>
       <p>
         Para el precio de la luz y las gasolineras, la app descarga datos abiertos oficiales (Red
@@ -145,8 +164,9 @@ const description =
 
       <h3>Datos que NO recogemos</h3>
       <p>
-        No accedemos a tus contactos, micrófono, cámara, calendario del móvil ni archivos del
-        dispositivo. Solo se lee el archivo .ics que tú eliges al importar eventos, y al añadir un
+        No accedemos a tus contactos, calendario del móvil ni archivos del dispositivo, ni pedimos
+        permiso de cámara o micrófono: las fotos y el dictado pasan por las herramientas del sistema
+        que tú abres. Solo se lee el archivo .ics que tú eliges al importar eventos, y al añadir un
         evento a tu calendario se abre tu app de calendario para que lo guardes tú. Los permisos que
         usa la app son: acceso a Internet, estado de la red, ubicación aproximada (solo al pulsar
         «Cerca de mí») y envío de notificaciones.
@@ -173,7 +193,8 @@ const description =
       <ul>
         <li>
           <strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Functions,
-          Cloud Messaging y Analytics) y <strong>Google Play</strong> (Billing). Pueden tratar datos
+          Cloud Messaging, Analytics y Crashlytics) y <strong>Google Play</strong> (Billing y los
+          servicios de ML Kit, que funcionan en el dispositivo). Pueden tratar datos
           fuera de tu país; Google aplica las garantías previstas en la normativa de protección de
           datos. Más información en la
           <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
