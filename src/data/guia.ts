@@ -39,8 +39,8 @@ export const comparativa: { funcion: string; gratis: string; plus: string }[] = 
   { funcion: "Logros, rachas y reto del hogar", gratis: "✓", plus: "✓" },
   { funcion: "Gastos compartidos y finanzas personales", gratis: "✓", plus: "✓" },
   { funcion: "Compra por voz, menú de la semana y despensa", gratis: "✓", plus: "✓" },
-  { funcion: "Widgets y recordatorios", gratis: "✓", plus: "✓" },
-  { funcion: "Calendario del hogar, cumpleaños y widgets del calendario", gratis: "✓", plus: "✓" },
+  { funcion: "Calendario del hogar, cumpleaños y widgets de hoy, día, semana y mes", gratis: "✓", plus: "✓" },
+  { funcion: "Recordatorio diario y avisos del hogar", gratis: "✓", plus: "✓" },
   { funcion: "Modo familia y modo infantil", gratis: "✓", plus: "✓" },
   { funcion: "Precio de la luz, gasolineras, servicios cerca y tus tiendas", gratis: "✓", plus: "✓" },
   { funcion: "Compañías del hogar (luz, agua, fibra…)", gratis: "3", plus: "Sin límite" },
@@ -62,7 +62,7 @@ export const comparativa: { funcion: string; gratis: string; plus: string }[] = 
   { funcion: "Metas de ahorro del hogar", gratis: "—", plus: "✓" },
   { funcion: "Informes mensuales y anuales en PDF y CSV", gratis: "—", plus: "✓" },
   { funcion: "Estadísticas avanzadas y resumen completo de cada mes", gratis: "—", plus: "✓" },
-  { funcion: "Personalización de colores", gratis: "—", plus: "✓" },
+  { funcion: "Colores de la app y de los widgets", gratis: "—", plus: "✓" },
 ];
 
 export const planes = [
@@ -115,7 +115,11 @@ export const faqs = [
   },
   {
     q: "¿Cómo sé lo que caduca en casa?",
-    a: "Al vaciar el carro de una lista, pasa lo comprado a Compra → Despensa: la caducidad se estima según el tipo de producto y puedes cambiarla. Con HogarPlus la lee de una foto del envase y te avisa de lo que caduca hoy o mañana.",
+    a: "Al vaciar el carro de una lista, pasa lo comprado a Compra → Despensa: la caducidad se estima según el tipo de producto y puedes cambiarla. Con HogarPlus la lee de una foto del envase y te avisa de lo que caduca hoy o mañana. Con el menú ⋮ de cada producto lo marcas como consumido o lo eliminas.",
+  },
+  {
+    q: "¿Qué widgets tiene HogarGo?",
+    a: "Cuatro del calendario: Hoy y mañana (lo siguiente y cuánto falta), Día (hora a hora), Semana y Mes. En el del mes, toca un día y ves lo que tiene sin abrir la app. Mantén pulsada la pantalla de inicio, entra en Widgets y busca HogarGo.",
   },
   {
     q: "¿Cuándo es más barato poner la lavadora?",
@@ -127,7 +131,7 @@ export const faqs = [
   },
   {
     q: "¿Lo que ahorro cuenta como gasto?",
-    a: "No. Con «Ahorrar» el dinero sale de Mi cuenta y se ve aparte, en verde, como Ahorrado. Tus finanzas personales solo las ves tú, y con el ojo ocultas los importes.",
+    a: "No. Con «Ahorrar» el dinero sale de Mi cuenta y se ve aparte, en verde, como Ahorrado. Tus finanzas personales solo las ves tú, y con el ojo ocultas los importes. Al pie de la tarjeta, «Total» suma tu cuenta y tus ahorros.",
   },
   {
     q: "Si pago HogarPlus, ¿los demás del hogar también lo tienen?",

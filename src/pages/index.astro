@@ -501,6 +501,7 @@ const faqJsonLd = JSON.stringify({
                 <li><strong>Mi cuenta y lo previsto a fin de mes,</strong> siempre a la vista junto a lo gastado. Con el ojo ocultas o muestras los importes: solo los ves tú.</li>
                 <li><strong>Confirma tu ingreso</strong> cuando lo cobres: si el importe cambia, lo corriges y entra en Mi cuenta.</li>
                 <li><strong>Ahorrar y Retirar</strong> de un toque. Lo ahorrado se ve en verde y no cuenta como gasto.</li>
+                <li><strong>Total:</strong> tu cuenta y tus ahorros sumados, al pie de la tarjeta del mes.</li>
                 <li><strong>Presupuestos por categoría</strong> con barras que se ponen en rojo si te pasas.</li>
                 <li><strong>Gastos fijos personales</strong> que se apuntan solos cada mes, con HogarPlus.</li>
               </ul>
@@ -548,7 +549,7 @@ const faqJsonLd = JSON.stringify({
                 <li><strong>Precio de la luz</strong> por horas, la franja más barata y los precios de mañana. También en una tarjeta del Inicio.</li>
                 <li><strong>Gasolineras</strong> con los precios oficiales de hoy, cerca de ti o por provincia. Apunta el repostaje de un toque con HogarPlus.</li>
                 <li><strong>Mis compañías:</strong> luz, agua, fibra o seguros con su contrato y su teléfono. Apunta el recibo con el importe del último y, con HogarPlus, mira su evolución en 12 meses (3 compañías gratis, sin límite con HogarPlus).</li>
-                <li><strong>Tus tiendas:</strong> la ficha de cada una con la compra media, cada cuánto vais, quién compra y cómo llegar. Estadísticas completas con HogarPlus.</li>
+                <li><strong>Tus tiendas:</strong> la ficha de cada una con la compra media, cada cuánto vais, quién compra y cómo llegar. Añade las tuyas y elige su categoría. Estadísticas completas con HogarPlus.</li>
                 <li><strong>Servicios cerca:</strong> farmacias, cajeros o supermercados en tu app de mapas.</li>
               </ul>
               <p class="feat__note">La luz y las gasolineras usan datos públicos oficiales. Donde no hay datos se ven atenuadas, con «No disponible en tu zona».</p>
@@ -608,7 +609,7 @@ const faqJsonLd = JSON.stringify({
               </ol>
               <ul class="feat__checks">
                 <li><strong>Menú de la semana:</strong> elige recetas para cada comida y pasa los ingredientes a la lista sin repetir lo ya enviado. Con HogarPlus, tus propias recetas y las próximas semanas.</li>
-                <li><strong>Despensa:</strong> al vaciar el carro guardas lo comprado con su caducidad estimada. Con HogarPlus, la lee de una foto del envase y te avisa antes de que caduque.</li>
+                <li><strong>Despensa:</strong> al vaciar el carro guardas lo comprado con su caducidad estimada. Con el menú ⋮ de cada producto, márcalo como consumido (resta una unidad) o elimínalo. Con HogarPlus, lee la caducidad de una foto del envase y te avisa antes de que caduque.</li>
               </ul>
               <a class="feat__more" href="/manual#compra">Ver en el manual →</a>
             </div>
@@ -627,7 +628,7 @@ const faqJsonLd = JSON.stringify({
                 <li><strong>Tareas planificadas, recibos</strong> de los gastos fijos y <strong>cumpleaños</strong> de todos, sin apuntarlos dos veces.</li>
                 <li><strong>Vista de mes, semana o agenda</strong>, con filtros para ver solo lo tuyo o lo del hogar.</li>
                 <li><strong>Importa y exporta .ics</strong> desde Google Calendar, Outlook o el iPhone.</li>
-                <li><strong>Widgets</strong> de hoy, día, semana, 2 semanas o mes en la pantalla de inicio.</li>
+                <li><strong>Widgets</strong> de hoy y mañana, día, semana o mes en la pantalla de inicio. En el del mes, toca un día y ves lo que tiene sin abrir la app.</li>
               </ul>
               <a class="feat__more" href="/manual#calendario">Ver en el manual →</a>
             </div>
@@ -680,27 +681,18 @@ const faqJsonLd = JSON.stringify({
           <!-- Widget y avisos -->
           <article class="feat feat--rev reveal" style="--c:#3a557f;--cc:#e8edf6">
             <div class="feat__media">
-              <svg viewBox="0 0 300 250" role="img" aria-label="Widget Resumen del hogar con tareas de hoy, lista de la compra y tu saldo">
-                <g font-family="Inter, system-ui, sans-serif">
-                  <rect x="0" y="0" width="300" height="250" rx="22" fill="#dde6f7" />
-                  <rect x="14" y="14" width="272" height="78" rx="14" fill="#fff" />
-                  <text x="28" y="38" font-size="13" font-weight="800" fill="#07172f">✅ Tareas de hoy</text>
-                  <text x="28" y="60" font-size="11.5" fill="#38506d">Limpiar el baño</text>
-                  <text x="28" y="78" font-size="11.5" fill="#38506d">Sacar la basura y 2 más</text>
-                  <rect x="14" y="100" width="272" height="66" rx="14" fill="#fff" />
-                  <text x="28" y="124" font-size="13" font-weight="800" fill="#07172f">🛒 Lista de la compra</text>
-                  <text x="28" y="148" font-size="11.5" fill="#38506d">Tomates · Pan · Detergente</text>
-                  <rect x="14" y="174" width="272" height="62" rx="14" fill="#fff" />
-                  <text x="28" y="198" font-size="13" font-weight="800" fill="#07172f">💶 Tu saldo</text>
-                  <text x="28" y="222" font-size="13" font-weight="800" fill="#0b8f6a">Te deben 12,50 €</text>
-                </g>
-              </svg>
+              <div class="widgets-demo">
+                <img src="/manual/img/widget_prev_calendario_mes.webp" alt="Widget Mes del calendario: diciembre con los días que tienen algo apuntado y, a la derecha, lo próximo: el cumpleaños de Marcos, la comida familiar y la ITV del coche" width="640" height="360" loading="lazy" decoding="async" />
+                <img src="/manual/img/widget_prev_calendario_hoy.webp" alt="Widget Hoy y mañana: lo siguiente es el dentista, hoy de 15:00 a 16:30, y después la compra semanal" width="466" height="354" loading="lazy" decoding="async" />
+              </div>
             </div>
             <div class="feat__text">
               <span class="feat__tag">Widget y avisos</span>
               <h3>Tu día, sin abrir la app</h3>
               <ul class="feat__checks">
-                <li><strong>Widget</strong> con tus tareas de hoy, la compra y tu saldo, y <strong>widgets del calendario</strong> de hoy, día, semana, 2 semanas o mes, con el color y el modo de la app.</li>
+                <li><strong>Widgets del calendario:</strong> lo siguiente de hoy y mañana con cuánto falta, tu día hora a hora, la semana o el mes.</li>
+                <li><strong>Mes sin abrir la app:</strong> toca un día y el widget te enseña lo que tiene.</li>
+                <li><strong>Con el modo claro u oscuro y el color de la app.</strong> Con HogarPlus, elige otro color para los widgets en Opciones generales.</li>
                 <li><strong>Recordatorio diario</strong> a la hora que elijas.</li>
                 <li><strong>Pendientes en el icono</strong> de la app, sin sonido.</li>
                 <li>Avisos del <strong>reto del hogar</strong>, de la actividad de casa y de tu <strong>resumen del mes</strong>.</li>
@@ -1751,6 +1743,23 @@ const faqJsonLd = JSON.stringify({
     height: auto;
     margin: 16px auto 0;
     border-radius: 14px;
+  }
+  .widgets-demo {
+    display: grid;
+    gap: 14px;
+    max-width: 440px;
+    margin-inline: auto;
+  }
+  .widgets-demo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 22px;
+    box-shadow: 0 10px 28px rgba(0, 70, 170, 0.14);
+  }
+  .widgets-demo img + img {
+    width: 72%;
+    justify-self: end;
   }
   .feat__tag {
     display: inline-block;

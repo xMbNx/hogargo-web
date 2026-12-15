@@ -79,9 +79,9 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     <a href="#utilidades" style="--c:#0f8a8a"><span class="i">10</span><div><strong>Utilidades del hogar</strong><span>Luz, gasolineras, compañías y tiendas</span></div><b class="pg">12</b></a>
     <a href="#compra" style="--c:var(--naranja)"><span class="i">11</span><div><strong>Lista de la compra</strong><span>Listas, voz y texto pegado</span></div><b class="pg">13</b></a>
     <a href="#menu-despensa" style="--c:var(--naranja)"><span class="i">12</span><div><strong>Menú y despensa</strong><span>Recetas, semana y caducidades</span></div><b class="pg">14</b></a>
-    <a href="#calendario" style="--c:#2f62b8"><span class="i">13</span><div><strong>Calendario del hogar</strong><span>Eventos, cumpleaños y widgets</span></div><b class="pg">15</b></a>
+    <a href="#calendario" style="--c:#2f62b8"><span class="i">13</span><div><strong>Calendario del hogar</strong><span>Eventos, cumpleaños y sus widgets</span></div><b class="pg">15</b></a>
     <a href="#familia" style="--c:#c2477a"><span class="i">14</span><div><strong>Modo familia</strong><span>Hijos, tareas y modo infantil</span></div><b class="pg">16</b></a>
-    <a href="#widget" style="--c:var(--marca-osc)"><span class="i">15</span><div><strong>Widget y avisos</strong><span>Tu día, sin abrir la app</span></div><b class="pg">17</b></a>
+    <a href="#widget" style="--c:var(--marca-osc)"><span class="i">15</span><div><strong>Widgets y avisos</strong><span>Tu calendario, sin abrir la app</span></div><b class="pg">17</b></a>
     <a href="#configuracion" style="--c:var(--texto-2)"><span class="i">16</span><div><strong>Configuración</strong><span>Hogares, usuarios y ajustes</span></div><b class="pg">18</b></a>
     <a href="#hogarplus" style="--c:var(--bronce-osc)"><span class="i">17</span><div><strong>HogarPlus</strong><span>Gratis frente a Plus</span></div><b class="pg">19</b></a>
     <a href="#ayuda" style="--c:var(--marca-osc)"><span class="i">?</span><div><strong>Preguntas frecuentes</strong><span>Dudas habituales y contacto</span></div><b class="pg">20</b></a>
@@ -594,7 +594,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
         <li><span class="b">🏦</span><div><strong>Mi cuenta y el previsto</strong><span>Lo que tienes hoy y cómo acabará el mes. El lápiz la pone al día si no cuadra con el banco.</span></div></li>
         <li><span class="b">👁️</span><div><strong>Solo lo ves tú</strong><span>Con el ojo ocultas los importes: entonces solo se ve lo gastado.</span></div></li>
         <li><span class="b">✅</span><div><strong>Confirmar el ingreso</strong><span>Cuando cobres, «Confirmar» (o corrige el importe) y entra en Mi cuenta.</span></div></li>
-        <li><span class="b">🐷</span><div><strong>Ahorrar y Retirar</strong><span>Pasa dinero a tus cuentas de ahorro: se ve aparte, en verde, y no cuenta como gasto.</span></div></li>
+        <li><span class="b">🐷</span><div><strong>Ahorrar y Retirar</strong><span>Pasa dinero a tus cuentas de ahorro: se ve aparte, en verde, y no cuenta como gasto. Al pie, <strong>Total</strong> suma tu cuenta y tus ahorros.</span></div></li>
       </ul>
     </div>
   </div>
@@ -674,7 +674,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
 
   <div class="fila mt" style="gap:4mm;align-items:stretch">
     <div class="tarjeta col"><h3>📇 Mis compañías</h3><p>Luz, agua, fibra o seguros con su <strong>nº de contrato</strong>, teléfono y web. <strong>Apuntar recibo</strong> lo crea con el importe del último; la pestaña <strong>Evolución</strong> compara 12 meses <span class="etiqueta">PLUS</span></p><p style="font-size:8.5pt;margin:0">3 compañías gratis · sin límite con <span class="etiqueta">PLUS</span></p></div>
-    <div class="tarjeta col"><h3>🏪 Tus tiendas</h3><p>Dónde gastáis, según vuestros gastos. Su <strong>ficha</strong>: compra media, cada cuánto vais, quién compra y cómo llegar. Fíjala con la ⭐ o une nombres. Estadísticas completas <span class="etiqueta">PLUS</span></p></div>
+    <div class="tarjeta col"><h3>🏪 Tus tiendas</h3><p>Dónde gastáis, según vuestros gastos. Su <strong>ficha</strong>: compra media, cada cuánto vais, quién compra y cómo llegar. Fíjala con la ⭐, une nombres o añade las tuyas con su categoría. Estadísticas completas <span class="etiqueta">PLUS</span></p></div>
     <div class="tarjeta col"><h3>📍 Servicios cerca</h3><p>Supermercados, farmacias, cajeros… Toca uno y se abre tu app de mapas con los que tienes alrededor.</p></div>
   </div>
 
@@ -798,7 +798,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
       </svg>
       <ul style="margin-top:2mm">
         <li>Al <strong>vaciar el carro</strong>, pasa a la despensa lo que guardas en casa. La caducidad se <strong>estima según el tipo</strong> y puedes cambiarla.</li>
-        <li>Busca, ordena por caducidad o tipo y filtra. Marca <strong>Lo he abierto</strong>, <strong>Consumido</strong> o <strong>Se ha acabado: a la lista</strong>.</li>
+        <li>Busca, ordena por caducidad o tipo y filtra. Marca <strong>Lo he abierto</strong> o <strong>Se ha acabado: a la lista</strong>. Con el menú <strong>⋮</strong>: <strong>Consumido</strong> (resta una unidad) o <strong>Eliminar</strong>.</li>
       </ul>
     </div>
   </div>
@@ -868,8 +868,8 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
   <h3 style="font-size:13pt;margin:5mm 0 3mm">Widgets del calendario</h3>
   <div class="fila" style="gap:4mm;align-items:flex-end">
     <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_hoy.webp" alt="Widget Hoy y mañana" style="width:100%;max-height:33mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">Hoy y mañana</p></div>
+    <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_dia.webp" alt="Widget Día" style="width:100%;max-height:33mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">Día</p></div>
     <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_semana.webp" alt="Widget Semana" style="width:100%;max-height:33mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">Semana</p></div>
-    <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_tarjeta.webp" alt="Widget Calendario de 2 semanas" style="width:100%;max-height:33mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">2 semanas</p></div>
     <div class="col" style="text-align:center"><img src="/manual/img/widget_prev_calendario_mes.webp" alt="Widget Mes" style="width:100%;max-height:33mm;object-fit:contain"><p style="font-size:8.5pt;margin:1.5mm 0 0">Mes</p></div>
   </div>
 
@@ -941,39 +941,29 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
 
 <!-- ================= WIDGET Y AVISOS ================= -->
 <section class="pagina" id="widget" style="--c:var(--marca-osc)">
-  <div class="cab"><div class="num">15</div><div><h2>Widget y avisos</h2><div class="sub">Lo importante del día, sin abrir la app</div></div></div>
+  <div class="cab"><div class="num">15</div><div><h2>Widgets y avisos</h2><div class="sub">Tu calendario en la pantalla de inicio, sin abrir la app</div></div></div>
 
-  <div class="fila" style="gap:9mm;align-items:center">
-    <div class="col">
-      <!-- Infografía: widget del hogar -->
-      <svg viewBox="0 0 300 250" width="100%" role="img" aria-label="Widget Resumen del hogar con tareas de hoy, lista de la compra y tu saldo">
-        <g font-family="Plus Jakarta Sans, sans-serif">
-          <rect x="0" y="0" width="300" height="250" rx="22" fill="#dde6f7"/>
-          <rect x="14" y="14" width="272" height="78" rx="14" fill="#fff"/>
-          <text x="28" y="38" font-size="13" font-weight="800" fill="#1f2e47">✅ Tareas de hoy</text>
-          <text x="28" y="60" font-size="11.5" fill="#4a5468">Limpiar el baño</text>
-          <text x="28" y="78" font-size="11.5" fill="#4a5468">Sacar la basura y 2 más</text>
-          <text x="272" y="38" font-size="10.5" font-weight="700" fill="#c62828" text-anchor="end">1 atrasadas</text>
-          <rect x="14" y="100" width="272" height="66" rx="14" fill="#fff"/>
-          <text x="28" y="124" font-size="13" font-weight="800" fill="#1f2e47">🛒 Lista de la compra</text>
-          <text x="28" y="148" font-size="11.5" fill="#4a5468">Tomates · Pan · Detergente</text>
-          <rect x="14" y="174" width="272" height="62" rx="14" fill="#fff"/>
-          <text x="28" y="198" font-size="13" font-weight="800" fill="#1f2e47">💶 Tu saldo</text>
-          <text x="28" y="222" font-size="13" font-weight="800" fill="#0b8f6a">Te deben 12,50 €</text>
-        </g>
-      </svg>
+  <div class="fila" style="gap:7mm;align-items:center">
+    <div class="col" style="flex:1.25">
+      <img src="/manual/img/widget_prev_calendario_mes.webp" alt="Widget Mes: diciembre con puntos de color en los días con algo apuntado y, a la derecha, lo próximo: el cumpleaños de Marcos, la comida familiar y la ITV del coche" style="width:100%;display:block;border-radius:5mm;box-shadow:0 2mm 6mm rgba(0,40,100,.12)">
+      <p style="font-size:8.5pt;margin:1.5mm 0 0;text-align:center">Mes: <strong>toca un día</strong> y ves lo que tiene, sin abrir la app</p>
     </div>
     <div class="col">
-      <h3 style="font-size:13pt;margin-bottom:2mm">Widget «Resumen del hogar»</h3>
-      <p>Tus tareas de hoy, la lista de la compra y tu saldo en la pantalla de inicio del móvil.</p>
+      <h3 style="font-size:13pt;margin-bottom:2mm">Ponlo en tu móvil</h3>
       <ol style="margin:0;padding-left:5mm">
         <li>Mantén pulsada la pantalla de inicio del móvil.</li>
         <li>Entra en <strong>Widgets</strong> y busca HogarGo.</li>
-        <li>Arrastra <strong>Resumen del hogar</strong> donde quieras.</li>
+        <li>Arrastra el que quieras y agrándalo si quieres ver más.</li>
       </ol>
-      <p class="mt" style="font-size:9pt">Si aparece vacío, abre HogarGo una vez para cargar tu resumen.</p>
-      <p style="font-size:9pt">También hay <strong>widgets del calendario</strong>: hoy y mañana, día, semana, 2 semanas y mes (página 15). Todos usan el color y el modo claro u oscuro de la app.</p>
+      <p class="mt" style="font-size:9pt;margin-bottom:0">Si aparece vacío, abre HogarGo una vez para cargar el calendario.</p>
     </div>
+  </div>
+
+  <div class="fila mt" style="gap:4mm;align-items:stretch">
+    <div class="tarjeta col"><h3>⏭️ Hoy y mañana</h3><p>Lo siguiente en grande, con <strong>cuánto falta</strong>, y lo que viene después.</p></div>
+    <div class="tarjeta col"><h3>🕒 Día</h3><p>Tu día <strong>hora a hora</strong>: bloques de color y lo que se solapa, lado a lado.</p></div>
+    <div class="tarjeta col"><h3>🗓️ Semana</h3><p>La tira de días y lo de la semana en tarjetas, <strong>de lunes a domingo</strong>.</p></div>
+    <div class="tarjeta col"><h3>🎨 Su color</h3><p>Siguen el modo claro u oscuro y el color de la app. Elige otro en Opciones generales <span class="etiqueta">PLUS</span></p></div>
   </div>
 
   <h3 style="font-size:13pt;margin:7mm 0 3mm">Avisos que te ayudan</h3>
@@ -996,7 +986,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     <div class="tarjeta"><h3>🏠 Hogares</h3><ul><li>Cambia de hogar, renómbralo o crea uno nuevo.</li><li><strong>Generar invitación</strong>: enlace y código para que otros se unan.</li><li><strong>Unirse a un hogar existente</strong> con un código.</li><li>Abandona o elimina un hogar.</li></ul></div>
     <div class="tarjeta"><h3>👥 Usuarios</h3><ul><li>Edita nombres y elige avatar o foto de perfil.</li><li>Agrega usuarios sin cuenta.</li><li>Consulta puntos, tareas y el calendario de asignaciones de cada uno.</li></ul></div>
     <div class="tarjeta"><h3>🧭 Modo del hogar</h3><ul><li><strong>Compartida</strong>: varias personas, con ranking y saldos.</li><li><strong>Un usuario</strong>: solo tú, tareas, compra y finanzas.</li><li><strong>Modo familia</strong>: hijos, tareas de Bebé y Peques y modo infantil.</li><li>Elige y ordena los módulos del Inicio.</li></ul></div>
-    <div class="tarjeta"><h3>⚙️ Opciones generales</h3><ul><li>Tema <strong>claro u oscuro</strong> y <strong>personalización de colores</strong> <span class="etiqueta">PLUS</span>.</li><li>Notificaciones de tareas, economía y compra.</li><li>Recordatorio diario de tareas.</li><li>Idioma de la aplicación.</li><li>Restaurar valores iniciales y eliminar tu cuenta.</li></ul></div>
+    <div class="tarjeta"><h3>⚙️ Opciones generales</h3><ul><li>Tema <strong>claro u oscuro</strong>, <strong>color de la app</strong> y <strong>color de los widgets</strong> <span class="etiqueta">PLUS</span>.</li><li>Notificaciones de tareas, economía y compra.</li><li>Recordatorio diario de tareas.</li><li>Idioma de la aplicación.</li><li>Restaurar valores iniciales y eliminar tu cuenta.</li></ul></div>
     <div class="tarjeta"><h3>📊 Estadísticas <span class="etiqueta">PLUS</span></h3><p>Análisis detallado de tareas y economía. Desde aquí exportas los informes en PDF o CSV.</p></div>
     <div class="tarjeta"><h3>🎓 Tutoriales y Acerca de</h3><p>Repite los tutoriales de cada sección. En Acerca de: contacto, valorar la app, este manual y las páginas legales.</p></div>
   </div>
@@ -1054,7 +1044,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
       <tr><td>Franja de luz barata · repostaje · evolución de recibos y tiendas</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
       <tr><td>Informes mensuales y anuales en PDF y CSV</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
       <tr><td>Estadísticas avanzadas y resumen completo de cada mes</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
-      <tr><td>Categorías propias (también del calendario) y colores</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
+      <tr><td>Categorías propias (también del calendario) y colores de la app y los widgets</td><td class="gratis no">—</td><td class="plus si">✓</td></tr>
     </tbody>
   </table>
 
